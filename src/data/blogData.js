@@ -197,7 +197,7 @@ export const blogData = [
         `,
         date: "2026-04-15",
         author: "Sebastián - Consultor",
-        imageUrl: "/blog_banrep.png"
+        imageUrl: "/blog_banrep_2026.jpg"
     },
     {
         id: 11,
@@ -215,7 +215,7 @@ export const blogData = [
         `,
         date: "2026-04-17",
         author: "Sebastián - Consultor",
-        imageUrl: "/blog_medellin.png"
+        imageUrl: "/blog_medellin_2026.jpg"
     },
     {
         id: 12,
