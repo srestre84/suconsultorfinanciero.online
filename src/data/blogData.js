@@ -367,10 +367,10 @@ export const blogData = [
         id: 18,
         slug: "declaracion-de-renta-colombia-2026-creditos",
         relatedService: "hipotecario",
-        title: "Declaración de Renta 2026: Cómo usar tus créditos para pagar menos impuestos",
-        excerpt: "Conoce los topes de la DIAN para personas naturales en 2026 y aprende a deducir legalmente usando los intereses de tus créditos de vivienda.",
+        title: "Planeación Tributaria 2026-2027: Cómo usar tus créditos para pagar menos impuestos",
+        excerpt: "Prepara el cierre del año gravable 2026 y aprende a deducir legalmente en tu próxima declaración usando los intereses de tus créditos de vivienda.",
         content: `
-            <p>Se acerca la temporada de vencimientos para la <strong>declaración de renta de personas naturales en Colombia en 2026</strong> (sobre el año gravable 2025). Muchos contribuyentes ven esto como un gasto inevitable, pero si tienes deudas activas o compraste vivienda recientemente, tienes en tus manos herramientas legales muy potentes para reducir el impuesto a pagar o incluso generar un saldo a favor.</p>
+            <p>Al cierre de 2026, es clave revisar cómo quedarán tus soportes para la próxima <strong>declaración de renta de personas naturales en Colombia</strong> (año gravable 2026, que se presenta en 2027). Muchos contribuyentes ven esto como un gasto inevitable, pero si tienes deudas activas o compraste vivienda recientemente, tienes en tus manos herramientas legales muy potentes para reducir el impuesto a pagar o incluso generar un saldo a favor.</p>
 
             <h3>¿Quiénes deben declarar renta en 2026?</h3>
             <p>La DIAN establece que deben declarar renta quienes cumplan con alguno de los siguientes topes durante el año gravable 2025:</p>
@@ -382,7 +382,7 @@ export const blogData = [
             </ul>
 
             <h3>Deducciones clave: Intereses de Vivienda</h3>
-            <p>Si estás pagando un <strong>crédito hipotecario</strong> o un <strong>leasing habitacional</strong>, puedes deducir los intereses que le pagaste al banco in 2025. La ley en Colombia permite deducir hasta 1.200 UVT anuales por este concepto. Para aplicar este beneficio, debes solicitar a tu entidad financiera el <i>certificado de intereses para declaración de renta</i> y entregárselo a tu contador.</p>
+            <p>Si estás pagando un <strong>crédito hipotecario</strong> o un <strong>leasing habitacional</strong>, puedes deducir los intereses que le pagaste al banco durante 2026. La ley en Colombia permite deducir hasta 1.200 UVT anuales por este concepto. Para aplicar este beneficio, solicita a tu entidad financiera el <i>certificado de intereses para declaración de renta</i> al inicio de 2027 y entrégaselo a tu contador.</p>
 
             <h3>Leasing Habitacional y su ventaja tributaria</h3>
             <p>El leasing tiene un tratamiento fiscal muy interesante. Al inicio, la propiedad legal es del banco, por lo que este activo no suma directamente en tu patrimonio bruto (a menos que decidas declararlo de forma especial), lo cual puede evitar que superes el tope de patrimonio o disminuir el cálculo de tu renta presuntiva si aplica.</p>
@@ -398,7 +398,7 @@ export const blogData = [
         id: 19,
         slug: "cdt-vs-cuentas-ahorro-alto-rendimiento-colombia-2026",
         relatedService: "libre-inversion",
-        title: "¿CDT o Cuentas de Alto Rendimiento? Dónde rentar tu dinero en la segunda mitad de 2026",
+        title: "¿CDT o Cuentas de Alto Rendimiento? Dónde rentar tu dinero al cierre de 2026 y en 2027",
         excerpt: "Comparamos la rentabilidad y liquidez de los CDT frente a las cuentas de ahorros de alto rendimiento en Colombia para proteger tu capital de la inflación.",
         content: `
             <p>El panorama del ahorro en Colombia ha cambiado drásticamente. A medida que el Banco de la República ha ido reduciendo sus tasas de intervención para estimular la economía, los tradicionales CDT (Certificados de Depósito a Término) han visto caer sus rendimientos por debajo de los dos dígitos en muchas entidades. En este escenario, surge una gran duda para los ahorradores: ¿sigue siendo el CDT la mejor opción o conviene migrar a las cuentas de ahorros de alto rendimiento?</p>
