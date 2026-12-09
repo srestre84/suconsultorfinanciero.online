@@ -1,0 +1,48 @@
+name: Notificar Estado de WhatsApp
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'src/data/notesData.js'
+      - 'src/data/blogData.js'
+
+jobs:
+  notify-whatsapp:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Generar y enviar mensaje a WhatsApp
+        env:
+          WHATSAPP_TOKEN: ${{ secrets.WHATSAPP_TOKEN }}
+          WHATSAPP_PHONE_NUMBER_ID: ${{ secrets.WHATSAPP_PHONE_NUMBER_ID }}
+          WHATSAPP_TO: '5731667443613'
+        run: |
+          if [ -z "$WHATSAPP_TOKEN" ] || [ -z "$WHATSAPP_PHONE_NUMBER_ID" ]; then
+            echo "Faltan secrets WHATSAPP_TOKEN o WHATSAPP_PHONE_NUMBER_ID. Saltando envío."
+            exit 0
+          fi
+
+          MESSAGE=$(node -e "
+            import('./scripts/estado-whatsapp.mjs');
+          " 2>/dev/null || node scripts/estado-whatsapp.mjs)
+
+          jq -n --arg to "$WHATSAPP_TO" --arg body "$MESSAGE" '{
+            messaging_product: "whatsapp",
+            to: $to,
+            type: "text",
+            text: { preview_url: true, body: $body }
+          }' > payload.json
+
+          curl -sS -X POST "https://graph.facebook.com/v21.0/${WHATSAPP_PHONE_NUMBER_ID}/messages" \
+            -H "Authorization: Bearer ${WHATSAPP_TOKEN}" \
+            -H "Content-Type: application/json" \
+            -d @payload.json
