@@ -433,5 +433,55 @@ export const notesData = [
             <p>La verdadera libertad comienza cuando alcanzas 3, 6 y luego 12 meses de gastos cubiertos en reservas líquidas y activos productivos. En ese momento, dejas de aceptar condiciones laborales o comerciales humillantes por necesidad inmediata, y comienzas a tomar decisiones desde la serenidad y la visión estratégica.</p>
         `,
         date: "2026-10-28"
+    },
+    {
+        id: 25,
+        slug: "regla-prima-navidena",
+        title: "Nota de Temporada: Que tu Prima Construya Futuro, No Solo Regalos",
+        subtitle: "Estrategia de Fin de Año",
+        quote: "La prima de diciembre no es un permiso para gastar más; es la oportunidad anual más rápida para comprar tranquilidad para todo el año siguiente.",
+        author: "Sebastián Restrepo R.",
+        imageUrl: "/notas/flujo-de-caja-gestion.jpg",
+        excerpt: "Antes de destinar tu prima al consumo decembrino, separa primero el porcentaje que reducirá tus deudas o fortalecerá tu ahorro.",
+        content: `
+            <p>En diciembre es fácil dejarse llevar por la emoción de las fiestas y gastar la prima completa antes de que termine el mes. Sin embargo, quienes construyen patrimonio utilizan este ingreso extra como una palanca estratégica.</p>
+            <h3>Págate primero también en diciembre</h3>
+            <p>Separa al menos el 40% o 50% de tu prima apenas llegue a tu cuenta para abonar a capital de deudas caras o alimentar tu fondo de emergencia. Con el resto, disfruta las fiestas sin culpa y sin deudas nuevas.</p>
+        `,
+        date: "2026-12-02"
+    },
+    {
+        id: 26,
+        slug: "cuesta-de-enero-prevencion",
+        title: "Nota del Consultor: Enero se Gana en Diciembre",
+        subtitle: "Prevención y Flujo de Caja",
+        quote: "Quien celebra diciembre a cuotas, trabaja enero y febrero para pagar el pasado. Quien celebra con presupuesto, empieza el año nuevo construyendo patrimonio.",
+        author: "Sebastián Restrepo R.",
+        imageUrl: "/notas/dave-ramsey-presupuesto.jpg",
+        excerpt: "La cuesta de enero no es un fenómeno inevitable: es el resultado directo de las decisiones de consumo y crédito que tomas en diciembre.",
+        content: `
+            <p>Cada año, muchas personas sienten que enero es el mes más largo y difícil del calendario. En realidad, el problema rara vez es enero; es haber comprometido los ingresos futuros con tarjetas de crédito durante las fiestas.</p>
+            <h3>Celebra dentro de tu capacidad real</h3>
+            <p>Usa tus tarjetas únicamente a una cuota y solo para gastos que ya tienes cubiertos en efectivo. Empezar el año con cero resaca financiera te dará ventaja desde el primer día.</p>
+        `,
+        date: "2026-12-05"
+    },
+    {
+        id: 27,
+        slug: "balance-patrimonial-fin-de-ano",
+        title: "Nota de Cierre de Año: Haz tu Balance Patrimonial Antes de Brindar",
+        subtitle: "Auditoría Personal 2026",
+        quote: "Antes de escribir tus metas financieras del próximo año, mide exactamente cuánto bajaron tus deudas y cuánto crecieron tus activos este año.",
+        author: "Sebastián Restrepo R.",
+        imageUrl: "/notas/mide-para-crecer.jpg",
+        excerpt: "Cerrar el año con números claros te permite tomar mejores decisiones de inversión, compra de cartera y ahorro para el año que comienza.",
+        content: `
+            <p>Así como las empresas cierran sus libros contables en diciembre, tus finanzas personales merecen una auditoría anual de 20 minutos.</p>
+            <h3>Tres números clave para revisar hoy</h3>
+            <p>1. <strong>Saldo total de tus deudas</strong> hoy frente a enero.<br/>
+            2. <strong>Total de tus ahorros e inversiones</strong> líquidas.<br/>
+            3. <strong>Tasa promedio que estás pagando</strong> en tus créditos vigentes. Con esos datos claros, trazar tu plan 2027 será mucho más efectivo.</p>
+        `,
+        date: "2026-12-09"
     }
 ];

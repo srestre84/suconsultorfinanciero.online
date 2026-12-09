@@ -1375,5 +1375,85 @@ export const blogData = [
         date: "2026-11-23",
         author: "Sebastián - Consultor",
         imageUrl: "/blog_renegociar_tasas_usura.jpg"
+    },
+    {
+        id: 49,
+        slug: "prima-de-diciembre-estrategia-financiera-2026",
+        relatedService: "compra-cartera",
+        title: "Prima de Diciembre 2026: Cómo Distribuirla para Empezar el 2027 sin Deudas",
+        excerpt: "Aprende a asignar tu prima navideña con criterio financiero: reduce deudas caras, fortalece tu liquidez y disfruta las fiestas sin comprometer tu enero.",
+        content: `
+            <p>Diciembre es el mes de mayor movimiento comercial del año, y también el momento en que muchas familias ven desaparecer su <strong>prima de servicios</strong> en cuestión de días sin notar un avance real en su patrimonio. Con una distribución inteligente, este ingreso extra puede convertirse en el mejor impulso para tu estabilidad financiera en 2027.</p>
+
+            <h3>1. La regla práctica 40 / 30 / 30 para tu prima</h3>
+            <p>Antes de hacer compras navideñas, divide el valor neto de tu prima en tres bloques claros:</p>
+            <ul>
+                <li><strong>40% para reducir pasivos o fortalecer reservas:</strong> Úsalo para abonar a capital en la deuda con la tasa más alta (como tarjetas de crédito o libre inversión) o para completar tu fondo de emergencia.</li>
+                <li><strong>30% para metas de mediano plazo o inversión:</strong> Destínalo a un CDT, cuenta de ahorro de alto rendimiento, o como aporte inicial para vivienda.</li>
+                <li><strong>30% para disfrutar diciembre con tranquilidad:</strong> Regalos, cenas, viajes o celebraciones pagadas de contado, sin recurrir a cuotas que pesen en enero.</li>
+            </ul>
+
+            <div style="background: rgba(16, 185, 129, 0.08); padding: 1.25rem; border-left: 4px solid #10b981; border-radius: 8px; margin: 1.5rem 0;">
+                <p style="margin: 0;"><strong>Dato clave:</strong> Abonar a capital en un crédito caro no solo reduce tu deuda; genera un ahorro inmediato equivalente a la tasa de interés que dejas de pagar cada mes.</p>
+            </div>
+
+            <h3>2. Si tienes varias deudas, prioriza con estrategia</h3>
+            <p>Si tu prima no alcanza para saldar todas tus obligaciones, enfócate en una sola: la de mayor tasa efectiva anual (método avalancha) o la más pequeña para liberar flujo de caja mensual rápido (método bola de nieve). Y si tus tasas siguen siendo altas, evalúa una <strong>compra de cartera</strong> para consolidarlas a menor costo.</p>
+
+            <p>En <strong>Su Consultor Financiero</strong> te ayudamos a simular cuánto ahorras al abonar a capital o reestructurar tus créditos actuales antes de cerrar el año.</p>
+        `,
+        date: "2026-12-03",
+        author: "Sebastián - Consultor",
+        imageUrl: "/blog_ahorrar_invertir_colombia.jpg"
+    },
+    {
+        id: 50,
+        slug: "cierre-fiscal-y-planeacion-tributaria-fin-de-ano",
+        relatedService: "busqueda-banco-vivienda",
+        title: "Cierre de Año 2026: Checklist Financiero y Beneficios Tributarios Antes del 31 de Diciembre",
+        excerpt: "Revisa qué movimientos puedes hacer antes de terminar diciembre para optimizar tu carga tributaria, proteger tu liquidez y preparar tus proyectos de 2027.",
+        content: `
+            <p>Las últimas semanas del año son decisivas para tu planeación financiera y tributaria. Muchas decisiones que se toman antes del <strong>31 de diciembre</strong> tienen impacto directo en tu declaración de renta del próximo año y en tu capacidad de endeudamiento para proyectos de vivienda o inversión.</p>
+
+            <h3>1. Revisa tus aportes a cuentas AFC y pensión voluntaria</h3>
+            <p>Si eres declarante de renta o estás sujeto a retención en la fuente, verificar tus aportes acumulados a <strong>cuentas AFC</strong> (Ahorro para el Fomento de la Construcción) o fondos voluntarios de pensión te permite aprovechar los beneficios tributarios vigentes dentro de los topes legales, mientras construyes la cuota inicial de tu próxima vivienda.</p>
+
+            <h3>2. Audita tus créditos y seguros actuales</h3>
+            <p>Haz una revisión rápida de cierre de año:</p>
+            <ul>
+                <li>Verifica la <strong>tasa de interés E.A.</strong> de tus créditos hipotecarios, de vehículo y de consumo frente a las ofertas actuales del mercado.</li>
+                <li>Revisa los seguros asociados a tus créditos (vida deudores, incendio y terremoto) para confirmar que no estés pagando coberturas duplicadas o sobrecostos innecesarios.</li>
+            </ul>
+
+            <h3>3. Prepara tu perfil financiero para 2027</h3>
+            <p>Si planeas solicitar un crédito hipotecario o leasing habitacional en el primer trimestre de 2027, diciembre es el momento ideal para mantener tus tarjetas de crédito por debajo del 30% de utilización y evitar consultas innecesarias en centrales de riesgo.</p>
+        `,
+        date: "2026-12-06",
+        author: "Sebastián - Consultor",
+        imageUrl: "/blog_cifras_inversion_2026.jpg"
+    },
+    {
+        id: 51,
+        slug: "evitar-sobreendeudamiento-navideno-tarjetas-credito",
+        relatedService: "libre-inversion",
+        title: "Navidad sin Resaca Financiera: 5 Claves para Proteger tu Cupo y Flujo de Caja en Enero",
+        excerpt: "Evita la cuesta de enero aplicando reglas simples al usar tu tarjeta de crédito en temporada decembrina.",
+        content: `
+            <p>Cada enero se repite la misma historia: extractos bancarios inflados, cuotas acumuladas de regalos y viajes, y un presupuesto mensual asfixiado desde la primera quincena del año. La buena noticia es que disfrutar diciembre no requiere sacrificar tu tranquilidad de los próximos seis meses.</p>
+
+            <h3>5 reglas de oro para tus compras de temporada</h3>
+            <ol>
+                <li><strong>Define un tope total antes de salir a comprar:</strong> Asigna un presupuesto cerrado para regalos, cenas y entretenimiento. Si no está en el presupuesto, no se compra.</li>
+                <li><strong>Compra a 1 sola cuota:</strong> Si usas tarjeta de crédito para acumular puntos o cashback, págala a una cuota. Diferir gastos de consumo a 12 o 24 meses multiplica su costo real por los intereses.</li>
+                <li><strong>Cuidado con los "meses de gracia":</strong> Las promociones de "compra hoy y paga en marzo" suelen acumular intereses corrientes desde el primer día si no se pagan a una cuota.</li>
+                <li><strong>Evita los avances en efectivo:</strong> Es una de las formas más costosas de financiarse en el sistema financiero colombiano.</li>
+                <li><strong>Consolida si ya te excediste:</strong> Si terminas diciembre con saldos altos en varias tarjetas, no te quedes pagando mínimos; evalúa una compra de cartera con tasa preferencial en enero.</li>
+            </ol>
+
+            <p>Recuerda que el mejor regalo que puedes darte para el nuevo año es empezar enero con <strong>flujo de caja libre</strong> y control total sobre tus finanzas.</p>
+        `,
+        date: "2026-12-09",
+        author: "Sebastián - Consultor",
+        imageUrl: "/blog_compra_cartera_inteligente_2026.jpg"
     }
 ];
