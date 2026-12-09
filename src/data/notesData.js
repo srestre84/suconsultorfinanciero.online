@@ -441,7 +441,7 @@ export const notesData = [
         subtitle: "Estrategia de Fin de Año",
         quote: "La prima de diciembre no es un permiso para gastar más; es la oportunidad anual más rápida para comprar tranquilidad para todo el año siguiente.",
         author: "Sebastián Restrepo R.",
-        imageUrl: "/notas/flujo-de-caja-gestion.jpg",
+        imageUrl: "/notas/regla-prima-navidena.jpg",
         excerpt: "Antes de destinar tu prima al consumo decembrino, separa primero el porcentaje que reducirá tus deudas o fortalecerá tu ahorro.",
         content: `
             <p>En diciembre es fácil dejarse llevar por la emoción de las fiestas y gastar la prima completa antes de que termine el mes. Sin embargo, quienes construyen patrimonio utilizan este ingreso extra como una palanca estratégica.</p>
@@ -457,7 +457,7 @@ export const notesData = [
         subtitle: "Prevención y Flujo de Caja",
         quote: "Quien celebra diciembre a cuotas, trabaja enero y febrero para pagar el pasado. Quien celebra con presupuesto, empieza el año nuevo construyendo patrimonio.",
         author: "Sebastián Restrepo R.",
-        imageUrl: "/notas/dave-ramsey-presupuesto.jpg",
+        imageUrl: "/notas/cuesta-de-enero-prevencion.jpg",
         excerpt: "La cuesta de enero no es un fenómeno inevitable: es el resultado directo de las decisiones de consumo y crédito que tomas en diciembre.",
         content: `
             <p>Cada año, muchas personas sienten que enero es el mes más largo y difícil del calendario. En realidad, el problema rara vez es enero; es haber comprometido los ingresos futuros con tarjetas de crédito durante las fiestas.</p>
@@ -473,7 +473,7 @@ export const notesData = [
         subtitle: "Auditoría Personal 2026",
         quote: "Antes de escribir tus metas financieras del próximo año, mide exactamente cuánto bajaron tus deudas y cuánto crecieron tus activos este año.",
         author: "Sebastián Restrepo R.",
-        imageUrl: "/notas/mide-para-crecer.jpg",
+        imageUrl: "/notas/balance-patrimonial-fin-de-ano.jpg",
         excerpt: "Cerrar el año con números claros te permite tomar mejores decisiones de inversión, compra de cartera y ahorro para el año que comienza.",
         content: `
             <p>Así como las empresas cierran sus libros contables en diciembre, tus finanzas personales merecen una auditoría anual de 20 minutos.</p>

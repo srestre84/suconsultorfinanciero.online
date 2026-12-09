@@ -1404,7 +1404,7 @@ export const blogData = [
         `,
         date: "2026-12-03",
         author: "Sebastián - Consultor",
-        imageUrl: "/blog_ahorrar_invertir_colombia.jpg"
+        imageUrl: "/blog_prima_diciembre_2026.jpg"
     },
     {
         id: 50,
@@ -1430,7 +1430,7 @@ export const blogData = [
         `,
         date: "2026-12-06",
         author: "Sebastián - Consultor",
-        imageUrl: "/blog_cifras_inversion_2026.jpg"
+        imageUrl: "/blog_cierre_fiscal_2026.jpg"
     },
     {
         id: 51,
@@ -1454,6 +1454,6 @@ export const blogData = [
         `,
         date: "2026-12-09",
         author: "Sebastián - Consultor",
-        imageUrl: "/blog_compra_cartera_inteligente_2026.jpg"
+        imageUrl: "/blog_navidad_sin_deudas_2026.jpg"
     }
 ];
