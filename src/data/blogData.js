@@ -185,7 +185,7 @@ export const blogData = [
         id: 10,
         slug: "tasas-del-banco-de-la-republica-2026",
         relatedService: "busqueda-banco-vivienda",
-        title: "Tasas del Banco de la República 2026",
+        title: "Tasas del Banco de la República al Cierre de 2026 y Perspectiva 2027",
         excerpt: "Analizamos las últimas decisiones del Banco de la República y cómo impactan tu bolsillo, desde el crédito hipotecario hasta las tarjetas.",
         content: `
             <p>El Banco de la República ha sido el protagonista de las noticias financieras en Colombia durante los últimos meses. Con una inflación que empieza a dar tregua, la gran pregunta para los antioqueños es: ¿cuándo bajarán realmente las cuotas de mis créditos?</p>
@@ -910,8 +910,8 @@ export const blogData = [
         id: 39,
         slug: "tasas-interes-banco-republica-colombia-2026-analisis",
         relatedService: "busqueda-banco-vivienda",
-        title: "Tasas de Interés y BanRep en 2026: Por Qué la Política Monetaria Sigue Restrictiva y Cómo Gestionar tus Créditos",
-        excerpt: "Análisis con fuentes oficiales del Banco de la República sobre las presiones inflacionarias y fiscales que mantienen altas las tasas de interés en 2026, y cómo proteger tus finanzas.",
+        title: "Tasas de Interés y BanRep al Cierre de 2026: Por Qué la Política Monetaria Sigue Cautelosa y Cómo Gestionar tus Créditos",
+        excerpt: "Análisis con fuentes oficiales del Banco de la República sobre las presiones inflacionarias y fiscales al cierre de 2026, y cómo proteger tus finanzas rumbo a 2027.",
         content: `
             <p>En el debate económico cotidiano es común escuchar expectativas apresuradas sobre caídas inmediatas en las tasas de interés para compra de vivienda y consumo. Sin embargo, un análisis riguroso de las decisiones de la <strong>Junta Directiva del Banco de la República</strong> muestra una realidad distinta: la política monetaria en Colombia continúa operando en terreno contractivo y restrictivo, condicionada por la persistencia inflacionaria, la estrechez fiscal y la incertidumbre macroeconómica global.</p>
 
