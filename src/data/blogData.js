@@ -1455,5 +1455,90 @@ export const blogData = [
         date: "2026-12-09",
         author: "Sebastián - Consultor",
         imageUrl: "/blog_navidad_sin_deudas_2026.jpg"
+    },
+    {
+        id: 52,
+        slug: "que-banco-tiene-mejor-tasa-credito-hipotecario-colombia",
+        relatedService: "busqueda-banco-vivienda",
+        title: "¿Qué Banco Tiene la Mejor Tasa de Crédito Hipotecario en Colombia? Guía para Comparar Sin Costo",
+        excerpt: "No existe un único banco más barato para todos: la mejor tasa hipotecaria depende de tu perfil, tipo de vivienda (VIS o No VIS) y negociación multibanca. Aprende cómo compararlos sin costo.",
+        content: `
+            <p>Una de las preguntas más frecuentes al comprar vivienda en Colombia es: <strong>¿qué banco tiene la tasa de interés más baja para crédito hipotecario?</strong> La respuesta real —y la que puede ahorrarte entre $20 y $60 millones en intereses— es que <strong>el banco más barato cambia cada mes y depende directamente de tu perfil financiero</strong>.</p>
+
+            <h3>¿Por qué dos personas reciben tasas distintas en el mismo banco?</h3>
+            <p>Los bancos en Colombia asignan tasas de vivienda según una matriz de riesgo y convenios comerciales:</p>
+            <ul>
+                <li><strong>Tipo de vivienda:</strong> Vivienda VIS, No VIS, vivienda nueva con constructora aliada o vivienda usada.</li>
+                <li><strong>Modalidad:</strong> Crédito hipotecario tradicional en pesos, UVR o Leasing Habitacional (que suele ofrecer tasas más competitivas y financiación hasta del 80%).</li>
+                <li><strong>Perfil y puntaje crediticio:</strong> Estabilidad laboral o ingresos demostrables como independiente, nivel de endeudamiento y score en centrales de riesgo.</li>
+                <li><strong>Convenios y campañas vigentes:</strong> Cada entidad activa campañas de tasas preferenciales por temporadas para captar buenos perfiles.</li>
+            </ul>
+
+            <h3>El error más costoso: cotizar solo en tu banco de nómina</h3>
+            <p>Por comodidad, muchas personas solicitan su hipoteca únicamente en el banco donde reciben su salario. Sin embargo, una diferencia de apenas <strong>1.5% o 2% Efectivo Anual (E.A.)</strong> en un crédito de $200 millones a 15 años representa <strong>decenas de millones de pesos de diferencia</strong> al final del crédito.</p>
+
+            <h3>Cómo comparar +6 bancos sin filas y sin pagar asesoría</h3>
+            <p>Con una <strong>asesoría multibanca personalizada sin costo</strong>, evaluamos tu perfil una sola vez y comparamos las condiciones reales (tasa E.A., seguros, plazo y beneficios) entre más de 6 bancos aliados para que las entidades compitan por tu crédito.</p>
+            <p>👉 <a href="/comparar-tasas"><strong>Usa ahora nuestro Comparador de Tasas y Simulador de Ahorro Multibanca</strong></a> para estimar cuánto puedes ahorrar y solicitar tu comparativa real sin costo.</p>
+        `,
+        date: "2026-12-29",
+        author: "Sebastián - Consultor",
+        imageUrl: "/blog_arrendar_vs_comprar.jpg"
+    },
+    {
+        id: 53,
+        slug: "mejor-tasa-compra-de-cartera-bancos-colombia",
+        relatedService: "compra-cartera",
+        title: "¿Qué Banco Ofrece la Mejor Tasa para Compra de Cartera en Colombia? Cómo Ahorrar Millones",
+        excerpt: "Si tienes tarjetas de crédito o préstamos con tasas altas, comparar entre varios bancos mediante compra de cartera puede reducir tu cuota mensual y ahorrarte millones en intereses.",
+        content: `
+            <p>La <strong>compra de cartera</strong> es una de las herramientas financieras más poderosas en Colombia para dejar de regalar dinero en intereses. Consiste en trasladar tus deudas actuales (tarjetas de crédito, créditos de consumo, vehículo o incluso hipotecario) hacia otro banco que te ofrece una <strong>tasa de interés significativamente más baja</strong>.</p>
+
+            <h3>¿Cuándo vale la pena hacer una compra de cartera?</h3>
+            <ul>
+                <li>Cuando pagas tasas en tarjetas de crédito cercanas a la tasa de usura (más del 24% E.A.) o créditos de libre inversión por encima del 20% E.A.</li>
+                <li>Cuando tienes 3 o más cuotas distintas cada mes y quieres <strong>unificar todo en una sola cuota más baja</strong>.</li>
+                <li>Cuando tu puntaje crediticio mejoró desde que sacaste tu crédito original y hoy calificas para una tasa preferencial.</li>
+            </ul>
+
+            <h3>Qué debes comparar además de la tasa de interés</h3>
+            <p>Para asegurar que el ahorro sea real, siempre revisamos tres variables en conjunto:</p>
+            <ol>
+                <li><strong>Tasa Efectiva Anual (E.A.):</strong> Es la única medida justa para comparar un banco contra otro.</li>
+                <li><strong>Plazo total:</strong> Bajar la cuota solo alargando el plazo no siempre reduce el interés total; el objetivo es bajar la tasa y optimizar el plazo.</li>
+                <li><strong>Seguros y costos asociados:</strong> Validar que el seguro de vida deudores no se coma el ahorro obtenido en tasa.</li>
+            </ol>
+
+            <h3>Compara tu ahorro en menos de 1 minuto</h3>
+            <p>Como <strong>asesor financiero multibanca</strong>, revisamos tu caso entre más de 6 bancos aliados para conseguirte la tasa más baja posible con <strong>asesoría personalizada 100% sin costo</strong>.</p>
+            <p>👉 <a href="/comparar-tasas"><strong>Simula cuánto ahorrarías en tu Compra de Cartera aquí</strong></a> y recibe tu diagnóstico gratuito por WhatsApp.</p>
+        `,
+        date: "2026-12-29",
+        author: "Sebastián - Consultor",
+        imageUrl: "/blog_compra_cartera_inteligente_2026.jpg"
+    },
+    {
+        id: 54,
+        slug: "comparar-tasas-credito-libre-inversion-colombia",
+        relatedService: "libre-inversion",
+        title: "Cómo Conseguir la Tasa Más Baja en Crédito de Libre Inversión Comparando Varios Bancos",
+        excerpt: "Las tasas de libre inversión en Colombia pueden variar más de 6 puntos porcentuales entre un banco y otro. Descubre cómo comparar sin afectar tu Datacrédito y con asesoría sin costo.",
+        content: `
+            <p>Cuando necesitas liquidez para un proyecto personal, remodelación, estudio o inversión, el <strong>crédito de libre inversión</strong> suele ser la primera opción. El problema es que es uno de los productos con <strong>mayor dispersión de tasas entre bancos en Colombia</strong>: mientras una entidad puede ofrecerte 25% E.A., otra podría aprobarte el mismo monto por debajo del 18% E.A. según tu perfil.</p>
+
+            <h3>3 errores que encarecen tu crédito de libre inversión</h3>
+            <ol>
+                <li><strong>Aceptar el "preaprobado" de la app de tu banco:</strong> Los créditos preaprobados en un clic suelen venir con la tasa estándar más alta del banco, no con la tasa negociada.</li>
+                <li><strong>Radicar en 5 bancos por tu cuenta:</strong> Hacer múltiples solicitudes desordenadas genera huellas de consulta en centrales de riesgo que pueden bajar tu score y empeorar tus condiciones.</li>
+                <li><strong>No evaluar alternativas más económicas:</strong> Dependiendo de tu perfil, una <strong>libranza</strong> (si eres empleado o pensionado) o un crédito con garantía puede ofrecerte una tasa mucho menor que un libre inversión tradicional.</li>
+            </ol>
+
+            <h3>Ventajas de comparar con asesoría multibanca sin costo</h3>
+            <p>En <strong>Su Consultor Financiero</strong> analizamos tu perfil financiero y comparamos opciones entre <strong>+6 bancos aliados</strong> antes de radicar, ahorrándote filas, tiempo y millones en intereses — sin cobrarte un solo peso por la asesoría.</p>
+            <p>👉 <a href="/comparar-tasas"><strong>Ingresa al Simulador de Ahorro Multibanca</strong></a> y calcula cuánto baja tu cuota al conseguir una mejor tasa.</p>
+        `,
+        date: "2026-12-29",
+        author: "Sebastián - Consultor",
+        imageUrl: "/blog_claves_negociar_tasa.jpg"
     }
 ];

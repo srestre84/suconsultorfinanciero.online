@@ -9,6 +9,8 @@ import Consulting from '../components/Consulting';
 import Testimonials from '../components/Testimonials';
 import RateCalculator from '../components/RateCalculator';
 import DebtCapacityCalculator from '../components/DebtCapacityCalculator';
+import RateSavingsSimulator from '../components/RateSavingsSimulator';
+import FaqSection from '../components/FaqSection';
 
 import Mission from '../components/Mission';
 import Hero from '../components/Hero';
@@ -25,7 +27,7 @@ import { useParams } from 'react-router-dom';
 
 function Home() {
     const { id: routeId } = useParams();
-    const [activeCalcTab, setActiveCalcTab] = React.useState('capacity');
+    const [activeCalcTab, setActiveCalcTab] = React.useState('compare');
 
     React.useEffect(() => {
         if (routeId) {
@@ -41,8 +43,8 @@ function Home() {
     return (
         <main>
             <Helmet>
-                <title>Su Consultor Financiero | Asesor Multibanca & Subasta de Créditos Colombia</title>
-                <meta name="description" content="¿Tienes un buen perfil financiero? Como tu asesor multibanca en Colombia, revisamos tu crédito entre +6 bancos aliados para Vivienda, Compra de Cartera y Libre Inversión. Cero filas, gestión digital o presencial según el caso, y asesoría 100% sin costo." />
+                <title>Mejor Tasa Bancaria en Colombia | Asesor Financiero Multibanca Sin Costo</title>
+                <meta name="description" content="Comparamos tu crédito entre +6 bancos aliados en Colombia para conseguirte la mejor tasa del mercado en Vivienda, Compra de Cartera, Libranza y Libre Inversión. Asesoría personalizada 100% sin costo y cero filas." />
 
                 {/* Open Graph / Facebook */}
                 <meta property="og:type" content="website" />
@@ -219,6 +221,14 @@ function Home() {
                 {/* Contenedor de Tabs en Home */}
                 <div style={{ display: 'flex', justifyContent: 'center', gap: '1rem', marginBottom: '2rem', flexWrap: 'wrap' }}>
                     <button 
+                        className={`btn ${activeCalcTab === 'compare' ? 'btn-primary' : 'btn-outline'}`}
+                        onClick={() => setActiveCalcTab('compare')}
+                        style={{ borderRadius: '25px', padding: '0.6rem 1.5rem', fontWeight: 'bold', display: 'inline-flex', alignItems: 'center', gap: '6px' }}
+                    >
+                        <CorporateIcon name="trending-down" size={18} color={activeCalcTab === 'compare' ? 'white' : 'blue'} />
+                        Comparador de Tasas (+6 Bancos)
+                    </button>
+                    <button 
                         className={`btn ${activeCalcTab === 'capacity' ? 'btn-primary' : 'btn-outline'}`}
                         onClick={() => setActiveCalcTab('capacity')}
                         style={{ borderRadius: '25px', padding: '0.6rem 1.5rem', fontWeight: 'bold', display: 'inline-flex', alignItems: 'center', gap: '6px' }}
@@ -237,9 +247,12 @@ function Home() {
                 </div>
 
                 <div className="glass" style={{ padding: '2.5rem 2rem', borderRadius: '30px' }}>
-                    {activeCalcTab === 'capacity' ? <DebtCapacityCalculator /> : <RateCalculator />}
+                    {activeCalcTab === 'compare' ? <RateSavingsSimulator compact /> : activeCalcTab === 'capacity' ? <DebtCapacityCalculator /> : <RateCalculator />}
                 </div>
             </section>
+
+            {/* Preguntas Frecuentes + Schema FAQPage para SEO */}
+            <FaqSection />
 
             {/* Sección de Testimonios (Social Proof) */}
             <Testimonials />

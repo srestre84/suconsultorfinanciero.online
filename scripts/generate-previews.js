@@ -137,6 +137,12 @@ function generatePage(routePath, title, description, image, url) {
         customHtml = customHtml.replace('</head>', `    <link rel="canonical" href="${safeUrl}" />\n</head>`);
     }
 
+    // Inyectar bloque semántico <noscript> para crawlers que no ejecutan JS
+    const noscriptSeo = `<noscript><main style="max-width:800px;margin:2rem auto;font-family:sans-serif;padding:1rem;"><h1>${escapeTitle(title)}</h1><p>${safeDescription}</p><p><a href="${safeUrl}">Visitar Su Consultor Financiero</a></p></main></noscript>`;
+    if (!customHtml.includes('<noscript>')) {
+        customHtml = customHtml.replace('<div id="root"></div>', `<div id="root"></div>\n    ${noscriptSeo}`);
+    }
+
     // 1. Escribir versión directorio con index.html (para peticiones /ruta/)
     fs.writeFileSync(path.join(targetDir, 'index.html'), customHtml);
 
@@ -268,13 +274,20 @@ async function start() {
         generatePage(`diccionario/${item.id}`, title, description, image, url);
     }
 
-    // 5. Página de Calculadora
+    // 5. Página de Calculadora y Comparador de Tasas
     generatePage(
         'calculadora',
-        'Calculadora de Tasas de Interés | Su Consultor Financiero',
-        'Convierte fácilmente entre tasas Efectiva Anual (EA), Mes Vencido (MV), Trimestre Vencido y más. La herramienta esencial para tus finanzas.',
-        'https://suconsultorfinanciero.online/logo.png',
+        'Calculadora de Tasas y Capacidad de Crédito | Su Consultor Financiero',
+        'Compara tasas entre bancos, simula tu capacidad de crédito hipotecario y convierte tasas Efectiva Anual (EA) y Mes Vencido (MV) gratis.',
+        'https://suconsultorfinanciero.online/share-preview.png',
         'https://suconsultorfinanciero.online/calculadora'
+    );
+    generatePage(
+        'comparar-tasas',
+        'Comparador de Tasas entre Bancos en Colombia | Asesoría Sin Costo',
+        'Simula cuánto puedes ahorrar en Vivienda, Compra de Cartera, Libre Inversión o Libranza comparando tasas entre +6 bancos aliados con asesoría personalizada 100% sin costo.',
+        'https://suconsultorfinanciero.online/share-preview.png',
+        'https://suconsultorfinanciero.online/comparar-tasas'
     );
 
 
@@ -304,8 +317,9 @@ async function start() {
     const domain = 'https://suconsultorfinanciero.online';
     const sitemapUrls = [
         '/',
-        '/blog',
+        '/comparar-tasas',
         '/calculadora',
+        '/blog',
         '/inmuebles',
         '/sobre-mi',
         '/privacidad',
@@ -353,6 +367,9 @@ async function start() {
         if (urlPath === '/') {
             priority = '1.0';
             changefreq = 'daily';
+        } else if (urlPath === '/comparar-tasas' || urlPath === '/calculadora') {
+            priority = '0.9';
+            changefreq = 'weekly';
         } else if (urlPath === '/blog' || urlPath === '/inmuebles' || urlPath.startsWith('/servicios/')) {
             priority = '0.8';
             changefreq = 'weekly';

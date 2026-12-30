@@ -11,43 +11,51 @@ const Hero = () => {
                 <div className="hero-content">
                     <div className="hero-badge animate-fade-in">
                         <span className="badge-dot"></span>
-                        Asesor Financiero Multibanca en Colombia
+                        Asesor Financiero Multibanca en Colombia • +6 Bancos Aliados
                     </div>
                     
                     <h1 className="hero-title animate-fade-in delay-1">
-                        Toma el control de tu <span className="text-gradient">libertad financiera</span> con <span className="text-highlight">estrategia matemática</span>.
+                        Consigue la <span className="text-gradient">mejor tasa bancaria</span> del mercado con <span className="text-highlight">asesoría sin costo</span>.
                     </h1>
                     
                     <p className="hero-subtitle animate-fade-in delay-2">
-                        Más de 15 años de trayectoria brindando <strong>consultoría financiera sin costo en Colombia</strong>. Como <strong>asesor financiero multibanca</strong>, te ayudo a transformar deudas en liquidez y asegurar las tasas de interés más bajas del mercado.
+                        Comparamos tu perfil en simultáneo entre <strong>+6 bancos aliados en Colombia</strong> para Vivienda, Compra de Cartera, Libre Inversión y Libranza. <strong>Sin filas, sin comisiones ocultas y con acompañamiento personalizado 100% gratuito</strong>.
                     </p>
                     
                     <div className="hero-actions animate-fade-in delay-3">
-                        <a 
-                            href="https://wa.me/573167443613?text=Hola%2C%20quiero%20una%20consultor%C3%ADa%20financiera" 
-                            target="_blank" 
-                            rel="noopener noreferrer" 
+                        <Link 
+                            to="/comparar-tasas"
                             className="btn-hero-primary"
                         >
                             <span className="btn-icon">
-                                <CorporateIcon name="chat" size={18} color="white" />
+                                <CorporateIcon name="trending-down" size={18} color="white" />
                             </span>
-                            Consultoría Gratis
-                        </a>
-                        <Link to="/#servicios" className="btn-hero-secondary">
-                            Ver Servicios
+                            Comparar Mi Tasa Gratis
                         </Link>
+                        <a 
+                            href="https://wa.me/573167443613?text=Hola%2C%20quiero%20buscar%20la%20mejor%20tasa%20del%20mercado%20entre%20varios%20bancos%20con%20asesor%C3%ADa%20sin%20costo." 
+                            target="_blank" 
+                            rel="noopener noreferrer" 
+                            className="btn-hero-secondary"
+                        >
+                            Asesoría por WhatsApp
+                        </a>
                     </div>
 
                     <div className="hero-stats animate-fade-in delay-3">
                         <div className="stat-item">
-                            <span className="stat-value">+10</span>
-                            <span className="stat-label">Años de Experiencia</span>
+                            <span className="stat-value">+6</span>
+                            <span className="stat-label">Bancos Aliados</span>
                         </div>
                         <div className="stat-divider"></div>
                         <div className="stat-item">
-                            <span className="stat-value">100%</span>
-                            <span className="stat-label">Transparencia</span>
+                            <span className="stat-value">$0</span>
+                            <span className="stat-label">Costo de Asesoría</span>
+                        </div>
+                        <div className="stat-divider"></div>
+                        <div className="stat-item">
+                            <span className="stat-value">+15</span>
+                            <span className="stat-label">Años de Trayectoria</span>
                         </div>
                     </div>
                 </div>

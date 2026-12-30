@@ -41,12 +41,12 @@ const Header = () => {
 
                 <nav className="header-nav" style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
                     <Link to="/" className="nav-link">Inicio</Link>
+                    <Link to="/comparar-tasas" className="nav-link nav-highlight">Comparar Tasas</Link>
                     <Link to="/sobre-mi" className="nav-link">Sobre mí</Link>
                     <Link to="/#servicios" className="nav-link">Servicios</Link>
                     <Link to="/inmuebles" className="nav-link">Inmuebles</Link>
-                    <Link to="/notas" className="nav-link">Notas Motivacionales</Link>
-                    <Link to="/privacidad" className="nav-link">Privacidad</Link>
-                    <Link to="/blog" className="nav-link nav-highlight" style={{ marginRight: '1rem' }}>Blog Financiero</Link>
+                    <Link to="/notas" className="nav-link">Notas</Link>
+                    <Link to="/blog" className="nav-link" style={{ marginRight: '1rem' }}>Blog</Link>
 
                     {/* Botón Toggle Dark Mode */}
                     <button

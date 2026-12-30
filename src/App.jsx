@@ -15,6 +15,7 @@ import PropertyDetail from './pages/PropertyDetail';
 import ServiceDetail from './pages/ServiceDetail';
 import DictionaryDetail from './pages/DictionaryDetail';
 import CalculatorDetail from './pages/CalculatorDetail';
+import CompareRates from './pages/CompareRates';
 import AboutMe from './pages/AboutMe';
 import RateService from './pages/RateService';
 import ManageReviews from './pages/ManageReviews';
@@ -89,6 +90,7 @@ function App() {
                         <Route path="/servicios/:id" element={<ServiceDetail />} />
                         <Route path="/diccionario/:id" element={<DictionaryDetail />} />
                         <Route path="/calculadora" element={<CalculatorDetail />} />
+                        <Route path="/comparar-tasas" element={<CompareRates />} />
                         <Route path="/notas" element={<Notes />} />
                         <Route path="/notas/:slug" element={<NoteDetail />} />
                     </Routes>

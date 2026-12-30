@@ -3,10 +3,11 @@ import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import RateCalculator from '../components/RateCalculator';
 import DebtCapacityCalculator from '../components/DebtCapacityCalculator';
+import RateSavingsSimulator from '../components/RateSavingsSimulator';
 import CorporateIcon from '../components/CorporateIcon';
 
 function CalculatorDetail() {
-    const [activeTab, setActiveTab] = useState('capacity');
+    const [activeTab, setActiveTab] = useState('compare');
 
     useEffect(() => {
         window.scrollTo(0, 0);
@@ -103,6 +104,14 @@ function CalculatorDetail() {
                     {/* Contenedor de Tabs */}
                     <div style={{ display: 'flex', justifyContent: 'center', gap: '1rem', marginBottom: '2rem', flexWrap: 'wrap' }}>
                         <button 
+                            className={`btn ${activeTab === 'compare' ? 'btn-primary' : 'btn-outline'}`}
+                            onClick={() => setActiveTab('compare')}
+                            style={{ borderRadius: '25px', padding: '0.6rem 1.5rem', fontWeight: 'bold', display: 'inline-flex', alignItems: 'center', gap: '6px' }}
+                        >
+                            <CorporateIcon name="trending-down" size={18} color={activeTab === 'compare' ? 'white' : 'blue'} />
+                            Comparador de Tasas
+                        </button>
+                        <button 
                             className={`btn ${activeTab === 'capacity' ? 'btn-primary' : 'btn-outline'}`}
                             onClick={() => setActiveTab('capacity')}
                             style={{ borderRadius: '25px', padding: '0.6rem 1.5rem', fontWeight: 'bold', display: 'inline-flex', alignItems: 'center', gap: '6px' }}
@@ -121,7 +130,7 @@ function CalculatorDetail() {
                     </div>
 
                     <div className="glass" style={{ padding: '2.5rem 2rem', borderRadius: '30px', marginBottom: '3rem' }}>
-                        {activeTab === 'capacity' ? <DebtCapacityCalculator /> : <RateCalculator />}
+                        {activeTab === 'compare' ? <RateSavingsSimulator compact /> : activeTab === 'capacity' ? <DebtCapacityCalculator /> : <RateCalculator />}
                     </div>
 
                     <div style={{ marginTop: '4rem', textAlign: 'center', background: 'rgba(var(--mostaza-rgb), 0.1)', padding: '2rem', borderRadius: '20px' }}>
