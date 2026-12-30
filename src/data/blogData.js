@@ -1483,7 +1483,7 @@ export const blogData = [
         `,
         date: "2026-12-29",
         author: "Sebastián - Consultor",
-        imageUrl: "/blog_arrendar_vs_comprar.jpg"
+        imageUrl: "/blog_mejor_tasa_hipotecario_2027.jpg"
     },
     {
         id: 53,
@@ -1515,7 +1515,7 @@ export const blogData = [
         `,
         date: "2026-12-29",
         author: "Sebastián - Consultor",
-        imageUrl: "/blog_compra_cartera_inteligente_2026.jpg"
+        imageUrl: "/blog_mejor_tasa_compra_cartera_2027.jpg"
     },
     {
         id: 54,
@@ -1539,6 +1539,6 @@ export const blogData = [
         `,
         date: "2026-12-29",
         author: "Sebastián - Consultor",
-        imageUrl: "/blog_claves_negociar_tasa.jpg"
+        imageUrl: "/blog_mejor_tasa_libre_inversion_2027.jpg"
     }
 ];
