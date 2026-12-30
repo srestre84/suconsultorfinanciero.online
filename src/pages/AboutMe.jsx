@@ -97,7 +97,7 @@ const AboutMe = () => {
               target="_blank" 
               rel="noopener noreferrer" 
               className="btn btn-primary"
-              style={{ background: '#25d366', borderColor: '#25d366', display: 'inline-flex', alignItems: 'center', gap: '0.5rem', padding: '0.8rem 1.6rem', borderRadius: '50px', fontWeight: 'bold' }}
+              style={{ background: 'var(--azul-oscuro)', borderColor: 'var(--azul-oscuro)', display: 'inline-flex', alignItems: 'center', gap: '0.5rem', padding: '0.85rem 1.7rem', borderRadius: '12px', fontWeight: '700' }}
             >
               <CorporateIcon name="chat" size={18} color="white" /> Escríbeme y Valídalo por WhatsApp
             </a>

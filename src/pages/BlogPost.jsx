@@ -4,6 +4,7 @@ import { Helmet } from 'react-helmet-async';
 import { blogData } from '../data/blogData';
 import { servicesData } from '../data/servicesData';
 import Comments from '../components/Comments';
+import CorporateIcon from '../components/CorporateIcon';
 
 function BlogPost() {
     const { slug } = useParams();
@@ -161,23 +162,23 @@ function BlogPost() {
                                 textAlign: 'left'
                             }}
                         >
-                            <div 
-                                style={{
-                                    position: 'absolute',
-                                    top: '-20px',
-                                    right: '-20px',
-                                    fontSize: '8rem',
-                                    opacity: '0.06',
-                                    userSelect: 'none',
-                                    pointerEvents: 'none'
-                                }}
-                            >
-                                {service.icon}
-                            </div>
-                            
                             <div style={{ display: 'flex', gap: '1rem', alignItems: 'center' }}>
-                                <span style={{ fontSize: '2.5rem', filter: 'drop-shadow(0 4px 6px rgba(0,0,0,0.1))' }}>{service.icon}</span>
-                                <h3 style={{ color: 'var(--azul-oscuro)', margin: 0, fontSize: '1.6rem', fontWeight: '800' }}>
+                                <div
+                                    style={{
+                                        width: '48px',
+                                        height: '48px',
+                                        borderRadius: '12px',
+                                        background: 'rgba(10, 37, 64, 0.06)',
+                                        border: '1px solid rgba(10, 37, 64, 0.12)',
+                                        display: 'flex',
+                                        alignItems: 'center',
+                                        justifyContent: 'center',
+                                        flexShrink: 0
+                                    }}
+                                >
+                                    <CorporateIcon name={service.icon} size={24} color="blueDark" />
+                                </div>
+                                <h3 style={{ color: 'var(--azul-oscuro)', margin: 0, fontSize: '1.5rem', fontWeight: '800' }}>
                                     ¿Necesitas ayuda con esto? Asesoría Especializada
                                 </h3>
                             </div>
@@ -199,19 +200,19 @@ function BlogPost() {
                                     style={{
                                         display: 'inline-flex',
                                         alignItems: 'center',
-                                        gap: '0.5rem',
-                                        backgroundColor: '#25D366',
+                                        gap: '0.55rem',
+                                        backgroundColor: 'var(--azul-oscuro)',
                                         color: '#fff',
-                                        fontWeight: 'bold',
-                                        padding: '0.8rem 1.8rem',
-                                        borderRadius: '30px',
+                                        fontWeight: '700',
+                                        padding: '0.85rem 1.8rem',
+                                        borderRadius: '12px',
                                         textDecoration: 'none',
-                                        boxShadow: '0 4px 15px rgba(37, 211, 102, 0.3)',
+                                        boxShadow: '0 6px 16px rgba(10, 37, 64, 0.22)',
                                         border: 'none',
                                         cursor: 'pointer'
                                     }}
                                 >
-                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ fill: '#fff' }}><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 1 1-7.6-7.6 8.38 8.38 0 0 1 3.8.9L22 7l-1.5 5.5Z"/></svg>
+                                    <CorporateIcon name="chat" size={18} color="white" />
                                     Asesoría por WhatsApp gratis
                                 </a>
                                 <Link 
@@ -221,9 +222,9 @@ function BlogPost() {
                                         display: 'inline-flex',
                                         alignItems: 'center',
                                         gap: '0.5rem',
-                                        fontWeight: 'bold',
-                                        padding: '0.8rem 1.8rem',
-                                        borderRadius: '30px',
+                                        fontWeight: '700',
+                                        padding: '0.85rem 1.8rem',
+                                        borderRadius: '12px',
                                         textDecoration: 'none',
                                         border: '1px solid var(--azul-oscuro)',
                                         color: 'var(--azul-oscuro)',

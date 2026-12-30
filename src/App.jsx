@@ -3,7 +3,6 @@ import { HelmetProvider } from 'react-helmet-async';
 import { useEffect, lazy, Suspense } from 'react';
 import Header from './components/Header';
 import Footer from './components/Footer';
-import Chatbot from './components/Chatbot';
 import ShareWidget from './components/ShareWidget';
 import Home from './pages/Home';
 import { trackEvent, trackWhatsAppClick } from './utils/analytics';
@@ -122,7 +121,6 @@ function App() {
                         </Routes>
                     </Suspense>
                     <Footer />
-                    <Chatbot />
                     <ShareWidget />
                 </div>
             </BrowserRouter>

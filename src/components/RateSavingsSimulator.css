@@ -390,22 +390,22 @@ body.dark-mode .rss-tip {
     align-items: center;
     justify-content: center;
     gap: 0.6rem;
-    background: #25d366;
+    background: linear-gradient(135deg, #0a2540 0%, #163e6c 100%);
     color: #ffffff;
-    font-weight: 800;
+    font-weight: 700;
     font-size: 1rem;
     padding: 1rem 1.5rem;
-    border-radius: 14px;
+    border-radius: 12px;
     text-decoration: none;
-    box-shadow: 0 6px 18px rgba(37, 211, 102, 0.28);
+    box-shadow: 0 6px 18px rgba(10, 37, 64, 0.24);
     transition: all 0.25s ease;
     text-align: center;
 }
 
 .rss-cta-primary:hover {
-    background: #1fb858;
+    background: linear-gradient(135deg, #163e6c 0%, #0a2540 100%);
     transform: translateY(-2px);
-    box-shadow: 0 8px 22px rgba(37, 211, 102, 0.36);
+    box-shadow: 0 8px 22px rgba(10, 37, 64, 0.34);
 }
 
 .rss-cta-share {
