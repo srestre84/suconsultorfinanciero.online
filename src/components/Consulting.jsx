@@ -60,7 +60,7 @@ const Consulting = () => {
                             </div>
                             <h3 style={{ color: 'var(--azul-oscuro)', fontSize: '1.4rem', marginBottom: '1rem', fontWeight: '800' }}>{area.title}</h3>
                             <p style={{ fontSize: '1.05rem', color: 'var(--text-muted)', lineHeight: '1.7' }}>{area.description}</p>
-                            <span style={{ marginTop: 'auto', paddingTop: '1.2rem', color: 'var(--azul-claro)', fontWeight: '800', fontSize: '0.95rem', letterSpacing: '0.5px', textTransform: 'uppercase' }}>Consultar ahora →</span>
+                            <span style={{ marginTop: 'auto', paddingTop: '1.2rem', color: 'var(--azul-oscuro)', fontWeight: '800', fontSize: '0.95rem', letterSpacing: '0.5px', textTransform: 'uppercase', borderBottom: '2px solid var(--mostaza)', paddingBottom: '4px' }}>Consultar ahora →</span>
                         </div>
                     ))}
                 </div>

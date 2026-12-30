@@ -136,8 +136,8 @@ function Comments({ postId }) {
                     <button
                         onClick={() => setReplyingTo(replyingTo === comment.id ? null : comment.id)}
                         style={{
-                            background: 'none', border: 'none', color: 'var(--azul-claro)', cursor: 'pointer',
-                            padding: '0', marginTop: '0.8rem', fontSize: '0.9rem', textDecoration: 'underline'
+                            background: 'none', border: 'none', color: 'var(--azul-oscuro)', cursor: 'pointer',
+                            padding: '0', marginTop: '0.8rem', fontSize: '0.9rem', fontWeight: '600', textDecoration: 'underline'
                         }}
                     >
                         {replyingTo === comment.id ? 'Cancelar' : 'Responder'}
