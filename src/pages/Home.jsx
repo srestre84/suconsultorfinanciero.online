@@ -1,6 +1,6 @@
 import React from 'react';
 import { Helmet } from 'react-helmet-async';
-import { Link } from 'react-router-dom';
+import { Link, useParams } from 'react-router-dom';
 import Services from '../components/Services';
 import InstagramSection from '../components/InstagramSection';
 import Dictionary from '../components/Dictionary';
@@ -11,23 +11,19 @@ import RateCalculator from '../components/RateCalculator';
 import DebtCapacityCalculator from '../components/DebtCapacityCalculator';
 import RateSavingsSimulator from '../components/RateSavingsSimulator';
 import FaqSection from '../components/FaqSection';
-
 import Mission from '../components/Mission';
 import Hero from '../components/Hero';
 import BankSearch from '../components/BankSearch';
 import WhyConsultant from '../components/WhyConsultant';
 import PropertyCard from '../components/PropertyCard';
 import { properties } from '../data/properties';
-import { blogData } from '../data/blogData';
 import CorporateIcon from '../components/CorporateIcon';
 import './PropertyPreview.css';
-
-
-import { useParams } from 'react-router-dom';
 
 function Home() {
     const { id: routeId } = useParams();
     const [activeCalcTab, setActiveCalcTab] = React.useState('compare');
+    const [latestPosts, setLatestPosts] = React.useState([]);
 
     React.useEffect(() => {
         if (routeId) {
@@ -39,6 +35,19 @@ function Home() {
             }
         }
     }, [routeId]);
+
+    // Carga diferida del archivo de blog para mantener el bundle inicial ligero
+    React.useEffect(() => {
+        let mounted = true;
+        import('../data/blogData').then(({ blogData }) => {
+            if (!mounted) return;
+            const recent = [...blogData]
+                .sort((a, b) => new Date(b.date) - new Date(a.date))
+                .slice(0, 3);
+            setLatestPosts(recent);
+        }).catch(() => {});
+        return () => { mounted = false; };
+    }, []);
 
     return (
         <main>
@@ -108,28 +117,84 @@ function Home() {
                 </script>
             </Helmet>
 
+            {/* 1. Propuesta de Valor Principal */}
             <Hero />
-            <BankSearch />
+
+            {/* 2. Ventaja Multibanca vs 1 Banco */}
             <WhyConsultant />
 
-            {/* Sección de Artículos Recientes (Blog Preview) */}
-            <section className="section-padding container" id="blog-preview">
-                <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
-                    <span className="prop-preview-badge">Educación</span>
-                    <h2 style={{ color: 'var(--azul-oscuro)', marginTop: '0.5rem', display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
-                        Últimas Publicaciones
-                        <CorporateIcon name="book" size={24} color="blue" />
+            {/* 3. Comparador de Tasas y Herramientas (Movido arriba para máxima conversión) */}
+            <section className="section-padding container" id="calculadora">
+                <div style={{ textAlign: 'center', marginBottom: '2rem' }}>
+                    <h2 style={{ color: 'var(--azul-oscuro)', display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
+                        Herramientas Financieras Gratuitas
+                        <CorporateIcon name="calculator" size={24} color="blue" />
                     </h2>
-                    <p style={{ maxWidth: '700px', margin: '0.5rem auto 0', fontSize: '1.1rem' }}>
-                        Mantente al día con consejos financieros, guías de tasas y estrategias para mejorar tu historial crediticio en Colombia.
+                    <p style={{ maxWidth: '800px', margin: '0.5rem auto 2rem', fontSize: '1.1rem' }}>
+                        Simula tu ahorro comparando tasas entre bancos, calcula tu capacidad de crédito hipotecario o convierte tasas al instante.
                     </p>
                 </div>
 
-                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))', gap: '2rem' }}>
-                    {[...blogData]
-                        .sort((a, b) => new Date(b.date) - new Date(a.date))
-                        .slice(0, 3)
-                        .map((post) => (
+                {/* Contenedor de Tabs en Home */}
+                <div style={{ display: 'flex', justifyContent: 'center', gap: '1rem', marginBottom: '2rem', flexWrap: 'wrap' }}>
+                    <button
+                        className={`btn ${activeCalcTab === 'compare' ? 'btn-primary' : 'btn-outline'}`}
+                        onClick={() => setActiveCalcTab('compare')}
+                        style={{ borderRadius: '25px', padding: '0.6rem 1.5rem', fontWeight: 'bold', display: 'inline-flex', alignItems: 'center', gap: '6px' }}
+                    >
+                        <CorporateIcon name="trending-down" size={18} color={activeCalcTab === 'compare' ? 'white' : 'blue'} />
+                        Comparador de Tasas (+6 Bancos)
+                    </button>
+                    <button
+                        className={`btn ${activeCalcTab === 'capacity' ? 'btn-primary' : 'btn-outline'}`}
+                        onClick={() => setActiveCalcTab('capacity')}
+                        style={{ borderRadius: '25px', padding: '0.6rem 1.5rem', fontWeight: 'bold', display: 'inline-flex', alignItems: 'center', gap: '6px' }}
+                    >
+                        <CorporateIcon name="chart" size={18} color={activeCalcTab === 'capacity' ? 'white' : 'blue'} />
+                        Capacidad de Endeudamiento
+                    </button>
+                    <button
+                        className={`btn ${activeCalcTab === 'rates' ? 'btn-primary' : 'btn-outline'}`}
+                        onClick={() => setActiveCalcTab('rates')}
+                        style={{ borderRadius: '25px', padding: '0.6rem 1.5rem', fontWeight: 'bold', display: 'inline-flex', alignItems: 'center', gap: '6px' }}
+                    >
+                        <CorporateIcon name="calculator" size={18} color={activeCalcTab === 'rates' ? 'white' : 'blue'} />
+                        Convertidor de Tasas
+                    </button>
+                </div>
+
+                <div className="glass" style={{ padding: '2.5rem 2rem', borderRadius: '30px' }}>
+                    {activeCalcTab === 'compare' ? <RateSavingsSimulator compact /> : activeCalcTab === 'capacity' ? <DebtCapacityCalculator /> : <RateCalculator />}
+                </div>
+            </section>
+
+            {/* 4. Portafolio de Servicios */}
+            <Services />
+
+            {/* 5. Prueba Social (Testimonios) y Preguntas Frecuentes */}
+            <Testimonials />
+            <FaqSection />
+
+            {/* 6. Búsqueda de Banco para Vivienda y Propósito */}
+            <BankSearch />
+            <Mission />
+
+            {/* 7. Últimas Publicaciones del Blog (Carga diferida) */}
+            {latestPosts.length > 0 && (
+                <section className="section-padding container" id="blog-preview">
+                    <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
+                        <span className="prop-preview-badge">Educación</span>
+                        <h2 style={{ color: 'var(--azul-oscuro)', marginTop: '0.5rem', display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
+                            Últimas Publicaciones
+                            <CorporateIcon name="book" size={24} color="blue" />
+                        </h2>
+                        <p style={{ maxWidth: '700px', margin: '0.5rem auto 0', fontSize: '1.1rem' }}>
+                            Guías prácticas de tasas bancarias, compra de cartera y estrategias para mejorar tu perfil crediticio en Colombia.
+                        </p>
+                    </div>
+
+                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))', gap: '2rem' }}>
+                        {latestPosts.map((post) => (
                             <div key={post.id} className="glass shadow-hover animate-fade-in" style={{ display: 'flex', flexDirection: 'column', borderRadius: '15px', overflow: 'hidden', transition: 'transform 0.3s ease' }}>
                                 <img
                                     src={post.imageUrl}
@@ -159,20 +224,17 @@ function Home() {
                                 </div>
                             </div>
                         ))}
-                </div>
+                    </div>
 
-                <div style={{ textAlign: 'center', marginTop: '3rem' }}>
-                    <Link to="/blog" className="btn btn-primary">
-                        Ir al Blog completo
-                    </Link>
-                </div>
-            </section>
+                    <div style={{ textAlign: 'center', marginTop: '3rem' }}>
+                        <Link to="/blog" className="btn btn-primary">
+                            Ir al Blog completo
+                        </Link>
+                    </div>
+                </section>
+            )}
 
-
-            <Mission />
-            <Services />
-
-            {/* Nueva Sección de Vista Previa de Inmuebles */}
+            {/* 8. Inmuebles Destacados */}
             <section className="section-padding container prop-preview-section" id="inmuebles">
                 <div className="prop-preview-header">
                     <span className="prop-preview-badge">Oportunidades</span>
@@ -197,75 +259,21 @@ function Home() {
                 <div className="prop-preview-footer">
                     <Link to="/inmuebles" className="btn-view-all">
                         Ver todos los inmuebles
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m9 18 6-6-6-6" /></svg>
                     </Link>
                 </div>
             </section>
 
-
-
+            {/* 9. Diccionario Financiero */}
             <Dictionary />
 
-            {/* Sección de Calculadora y Simuladores en línea */}
-            <section className="section-padding container" id="calculadora">
-                <div style={{ textAlign: 'center', marginBottom: '2rem' }}>
-                    <h2 style={{ color: 'var(--azul-oscuro)', display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
-                        Herramientas Financieras Gratuitas
-                        <CorporateIcon name="calculator" size={24} color="blue" />
-                    </h2>
-                    <p style={{ maxWidth: '800px', margin: '0.5rem auto 2rem', fontSize: '1.1rem' }}>
-                        Simula tu capacidad de crédito hipotecario o convierte tasas de interés al instante con nuestras herramientas interactivas.
-                    </p>
-                </div>
-
-                {/* Contenedor de Tabs en Home */}
-                <div style={{ display: 'flex', justifyContent: 'center', gap: '1rem', marginBottom: '2rem', flexWrap: 'wrap' }}>
-                    <button 
-                        className={`btn ${activeCalcTab === 'compare' ? 'btn-primary' : 'btn-outline'}`}
-                        onClick={() => setActiveCalcTab('compare')}
-                        style={{ borderRadius: '25px', padding: '0.6rem 1.5rem', fontWeight: 'bold', display: 'inline-flex', alignItems: 'center', gap: '6px' }}
-                    >
-                        <CorporateIcon name="trending-down" size={18} color={activeCalcTab === 'compare' ? 'white' : 'blue'} />
-                        Comparador de Tasas (+6 Bancos)
-                    </button>
-                    <button 
-                        className={`btn ${activeCalcTab === 'capacity' ? 'btn-primary' : 'btn-outline'}`}
-                        onClick={() => setActiveCalcTab('capacity')}
-                        style={{ borderRadius: '25px', padding: '0.6rem 1.5rem', fontWeight: 'bold', display: 'inline-flex', alignItems: 'center', gap: '6px' }}
-                    >
-                        <CorporateIcon name="chart" size={18} color={activeCalcTab === 'capacity' ? 'white' : 'blue'} />
-                        Capacidad de Endeudamiento
-                    </button>
-                    <button 
-                        className={`btn ${activeCalcTab === 'rates' ? 'btn-primary' : 'btn-outline'}`}
-                        onClick={() => setActiveCalcTab('rates')}
-                        style={{ borderRadius: '25px', padding: '0.6rem 1.5rem', fontWeight: 'bold', display: 'inline-flex', alignItems: 'center', gap: '6px' }}
-                    >
-                        <CorporateIcon name="calculator" size={18} color={activeCalcTab === 'rates' ? 'white' : 'blue'} />
-                        Convertidor de Tasas
-                    </button>
-                </div>
-
-                <div className="glass" style={{ padding: '2.5rem 2rem', borderRadius: '30px' }}>
-                    {activeCalcTab === 'compare' ? <RateSavingsSimulator compact /> : activeCalcTab === 'capacity' ? <DebtCapacityCalculator /> : <RateCalculator />}
-                </div>
-            </section>
-
-            {/* Preguntas Frecuentes + Schema FAQPage para SEO */}
-            <FaqSection />
-
-            {/* Sección de Testimonios (Social Proof) */}
-            <Testimonials />
-
-            {/* Boletín de Suscripción / Lead Magnet */}
+            {/* 10. Lead Magnet, Consultoría, Transparencia e Instagram */}
             <section className="section-padding container" style={{ paddingBottom: '0' }}>
                 <Newsletter />
             </section>
 
-            {/* Nueva Sección de Consultorías */}
             <Consulting />
 
-            {/* Sección de Simulaciones Original */}
             <section className="section-padding container">
                 <div className="glass animate-fade-in delay-2" style={{ padding: '3rem 2rem', borderRadius: '20px' }}>
                     <h2>Simulaciones y Asesoría</h2>
@@ -291,7 +299,6 @@ function Home() {
             </section>
 
             <InstagramSection />
-
         </main>
     );
 }

@@ -1,5 +1,6 @@
 import React, { useState, useMemo } from 'react';
 import CorporateIcon from './CorporateIcon';
+import { trackSimulatorEvent } from '../utils/analytics';
 import './RateSavingsSimulator.css';
 
 const CREDIT_PRESETS = {
@@ -99,6 +100,7 @@ const RateSavingsSimulator = ({ compact = false }) => {
         setAmount(next.defaultAmount);
         setMonths(next.defaultMonths);
         setCurrentRateEA(next.marketAvgEA);
+        trackSimulatorEvent('select_product', { product: type, mode, amount: next.defaultAmount, months: next.defaultMonths });
     };
 
     const simulation = useMemo(() => {
@@ -356,6 +358,13 @@ const RateSavingsSimulator = ({ compact = false }) => {
                         target="_blank"
                         rel="noopener noreferrer"
                         className="rss-cta-primary"
+                        onClick={() => trackSimulatorEvent('click_whatsapp_quote', {
+                            product: creditType,
+                            mode,
+                            amount,
+                            months,
+                            totalSavings: simulation.totalSavings
+                        })}
                     >
                         <CorporateIcon name="chat" size={20} color="white" />
                         Cotizar mi Tasa Real entre +6 Bancos (Sin Costo)
