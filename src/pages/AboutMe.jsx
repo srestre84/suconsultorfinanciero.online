@@ -1,6 +1,7 @@
 import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import AboutMeSection from '../components/AboutMe';
+import CorporateIcon from '../components/CorporateIcon';
 import './AboutMe.css';
 
 const AboutMe = () => {
@@ -69,16 +70,21 @@ const AboutMe = () => {
         <div className="container">
           <div className="glass trust-container animate-fade-in" style={{ textAlign: 'center', maxWidth: '800px', margin: '0 auto' }}>
             <span style={{ 
-                display: 'inline-block',
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '6px',
                 padding: '0.35rem 0.9rem',
-                background: 'rgba(37, 211, 102, 0.15)',
-                color: '#15803d',
+                background: 'rgba(0, 43, 91, 0.08)',
+                color: 'var(--azul-oscuro)',
                 borderRadius: '50px',
                 fontSize: '0.85rem',
                 fontWeight: '700',
                 textTransform: 'uppercase',
                 marginBottom: '1rem'
-            }}>🛡️ Garantía de Transparencia</span>
+            }}>
+              <CorporateIcon name="shield" size={16} color="blue" />
+              Garantía de Transparencia
+            </span>
             <h3 style={{ fontSize: '1.4rem', marginBottom: '1rem', color: 'var(--azul-oscuro)' }}>
               ¿Quieres validar con qué bancos trabajo?
             </h3>
@@ -93,7 +99,7 @@ const AboutMe = () => {
               className="btn btn-primary"
               style={{ background: '#25d366', borderColor: '#25d366', display: 'inline-flex', alignItems: 'center', gap: '0.5rem', padding: '0.8rem 1.6rem', borderRadius: '50px', fontWeight: 'bold' }}
             >
-              <span>💬</span> Escríbeme y Valídalo por WhatsApp
+              <CorporateIcon name="chat" size={18} color="white" /> Escríbeme y Valídalo por WhatsApp
             </a>
           </div>
         </div>

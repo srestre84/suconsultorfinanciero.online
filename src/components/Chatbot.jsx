@@ -7,15 +7,15 @@ const Chatbot = () => {
     const [isOpen, setIsOpen] = useState(false);
     
     const initialOptions = [
-        { label: '📊 Simular Crédito / Amortización', value: 'simulacion' },
-        { label: '🧮 Calcular / Convertir Tasa', value: 'calcular_tasa' },
-        { label: '📖 Definiciones Financieras', value: 'definiciones' },
-        { label: '💬 Escribir al WhatsApp', value: 'whatsapp' }
+        { label: 'Simular Crédito / Amortización', value: 'simulacion' },
+        { label: 'Calcular / Convertir Tasa', value: 'calcular_tasa' },
+        { label: 'Definiciones Financieras', value: 'definiciones' },
+        { label: 'Escribir al WhatsApp', value: 'whatsapp' }
     ];
 
     const [messages, setMessages] = useState([
         { 
-            text: "¡Hola! Soy tu asistente financiero. 🤖<br/>Puedo ayudarte con la conversión de tasas, brindarte definiciones de términos financieros del mercado colombiano, o guiarte para simulaciones de crédito. Selecciona una opción o escribe tu consulta:", 
+            text: "¡Hola! Soy tu asistente financiero.<br/>Puedo ayudarte con la conversión de tasas, brindarte definiciones de términos financieros del mercado colombiano, o guiarte para simulaciones de crédito. Selecciona una opción o escribe tu consulta:", 
             sender: 'bot',
             options: initialOptions
         }
@@ -44,25 +44,25 @@ const Chatbot = () => {
             if (value === 'simulacion') {
                 responseText = "Para realizar simulaciones personalizadas de crédito hipotecario o compra de cartera, calcular tu capacidad de endeudamiento exacta o generar tablas de amortización detalladas con las tasas vigentes de los bancos colombianos, te daremos una asesoría directa e inmediata por WhatsApp. ¡Hagamos los números juntos!";
                 nextOptions = [
-                    { label: '💬 Chatear por WhatsApp ahora', value: 'whatsapp' },
-                    { label: '🏠 Volver al menú', value: 'menu' }
+                    { label: 'Chatear por WhatsApp ahora', value: 'whatsapp' },
+                    { label: 'Volver al menú', value: 'menu' }
                 ];
             } else if (value === 'definiciones') {
                 responseText = "Selecciona una de las definiciones financieras básicas para ver su significado, o escribe el término que desees consultar:";
                 nextOptions = [
-                    { label: '📈 ¿Qué es la Tasa EA?', value: 'def_ea' },
-                    { label: '🏦 ¿Qué es la Compra de Cartera?', value: 'def_compra' },
-                    { label: '⚖️ ¿Qué es la Tasa de Usura?', value: 'def_usura' },
-                    { label: '📋 Ver lista de conceptos', value: 'def_lista' },
-                    { label: '🏠 Volver al menú', value: 'menu' }
+                    { label: '¿Qué es la Tasa EA?', value: 'def_ea' },
+                    { label: '¿Qué es la Compra de Cartera?', value: 'def_compra' },
+                    { label: '¿Qué es la Tasa de Usura?', value: 'def_usura' },
+                    { label: 'Ver lista de conceptos', value: 'def_lista' },
+                    { label: 'Volver al menú', value: 'menu' }
                 ];
             } else if (value === 'calcular_tasa') {
                 responseText = "Puedo ayudarte a calcular y convertir tasas de interés (Efectiva Anual, Nominal Mes Vencido, Trimestre Vencido, etc.) al instante. Por favor escribe la tasa que deseas calcular/convertir (ej. <b>12% EA</b>, <b>1.5% MV</b>, o <b>2% TV</b>) o selecciona una opción rápida:";
                 nextOptions = [
-                    { label: '📈 Convertir 12% EA', value: 'calc_12_EA' },
-                    { label: '📈 Convertir 1.5% MV', value: 'calc_1.5_MV' },
-                    { label: '📈 Convertir 2.0% TV', value: 'calc_2.0_TV' },
-                    { label: '🏠 Volver al menú', value: 'menu' }
+                    { label: 'Convertir 12% EA', value: 'calc_12_EA' },
+                    { label: 'Convertir 1.5% MV', value: 'calc_1.5_MV' },
+                    { label: 'Convertir 2.0% TV', value: 'calc_2.0_TV' },
+                    { label: 'Volver al menú', value: 'menu' }
                 ];
             } else if (value.startsWith('calc_')) {
                 const parts = value.split('_');
@@ -95,13 +95,13 @@ const Chatbot = () => {
                 responseText += `</ul>`;
                 
                 nextOptions = [
-                    { label: '🧮 Convertir otra tasa', value: 'calcular_tasa' },
-                    { label: '🏠 Volver al menú', value: 'menu' }
+                    { label: 'Convertir otra tasa', value: 'calcular_tasa' },
+                    { label: 'Volver al menú', value: 'menu' }
                 ];
             } else if (value === 'whatsapp') {
-                responseText = "Conéctate de inmediato al WhatsApp del consultor para recibir asesoría personalizada, simulaciones de cuotas e información sobre tasas:<br/><br/><a href='https://wa.me/573167443613?text=Hola,%20me%20gustar%C3%ADa%20hacer%20una%20simulaci%C3%B3n%20y%20conocer%20los%20detalles%20de%20amortizaci%C3%B3n%20para%20un%20cr%C3%A9dito.' target='_blank' rel='noopener noreferrer' class='whatsapp-chat-link' style='display:inline-block; background-color:#25d366; color:white; padding:0.6rem 1.2rem; border-radius:20px; text-decoration:none; font-weight:bold; margin-top:0.5rem; text-align:center; box-shadow:0 4px 10px rgba(37,211,102,0.3)'>🟢 Escribir por WhatsApp</a>";
+                responseText = "Conéctate de inmediato al WhatsApp del consultor para recibir asesoría personalizada, simulaciones de cuotas e información sobre tasas:<br/><br/><a href='https://wa.me/573167443613?text=Hola,%20me%20gustar%C3%ADa%20hacer%20una%20simulaci%C3%B3n%20y%20conocer%20los%20detalles%20de%20amortizaci%C3%B3n%20para%20un%20cr%C3%A9dito.' target='_blank' rel='noopener noreferrer' class='whatsapp-chat-link' style='display:inline-block; background-color:#25d366; color:white; padding:0.6rem 1.2rem; border-radius:20px; text-decoration:none; font-weight:bold; margin-top:0.5rem; text-align:center; box-shadow:0 4px 10px rgba(37,211,102,0.3)'>Escribir por WhatsApp</a>";
                 nextOptions = [
-                    { label: '🏠 Volver al menú', value: 'menu' }
+                    { label: 'Volver al menú', value: 'menu' }
                 ];
             } else if (value === 'menu') {
                 responseText = "¿En qué más te puedo colaborar hoy? Selecciona una opción o escribe tu pregunta:";
@@ -111,8 +111,8 @@ const Chatbot = () => {
                 if (defKey === 'lista') {
                     responseText = "Puedes preguntar en el chat sobre cualquiera de estos conceptos clave:<br/>• UVT<br/>• SMLMV<br/>• TRM<br/>• CDT<br/>• Score Crediticio<br/>• Amortización<br/>• Capacidad de endeudamiento<br/>• Paz y Salvo<br/>• Abono a capital<br/>• Pre-aprobado hipotecario<br/>• Estudio de títulos<br/>• Avalúo comercial<br/>• Seguro de vida deudores<br/>• Ley de Borrón y Cuenta Nueva";
                     nextOptions = [
-                        { label: '💬 Consultar al Asesor (WhatsApp)', value: 'whatsapp' },
-                        { label: '🏠 Volver al menú', value: 'menu' }
+                        { label: 'Consultar al Asesor (WhatsApp)', value: 'whatsapp' },
+                        { label: 'Volver al menú', value: 'menu' }
                     ];
                 } else {
                     const termMap = {
@@ -129,8 +129,8 @@ const Chatbot = () => {
                         responseText = "Definición no encontrada.";
                     }
                     nextOptions = [
-                        { label: '📖 Ver otras definiciones', value: 'definiciones' },
-                        { label: '🏠 Volver al menú', value: 'menu' }
+                        { label: 'Ver otras definiciones', value: 'definiciones' },
+                        { label: 'Volver al menú', value: 'menu' }
                     ];
                 }
             }
@@ -162,12 +162,12 @@ const Chatbot = () => {
             const hasSimulationKeywords = ["AMORTIZA", "SIMULA", "DETALLE", "CUOTA", "PRESTAR", "TABLA", "CREDITO", "CRÉDITO", "FINANCIA", "LEASING", "VALOR"].some(word => textUpper.includes(word));
 
             if (hasSimulationKeywords) {
-                const responseText = "Para brindarte información específica sobre **amortizaciones, cuotas y simulaciones**, te daremos atención directa en nuestro canal de WhatsApp. Allí calculamos tu capacidad de endeudamiento en tiempo real con las tasas de los bancos y te generamos tu plan de pagos:<br/><br/><a href='https://wa.me/573167443613?text=Hola,%20me%20gustar%C3%ADa%20hacer%20una%20simulaci%C3%B3n%20y%20conocer%20los%20detalles%20de%20amortizaci%C3%B3n%20para%20un%20cr%C3%A9dito.' target='_blank' rel='noopener noreferrer' class='whatsapp-chat-link' style='display:inline-block; background-color:#25d366; color:white; padding:0.6rem 1.2rem; border-radius:20px; text-decoration:none; font-weight:bold; margin-top:0.5rem; text-align:center; box-shadow:0 4px 10px rgba(37,211,102,0.3)'>🟢 Escribir por WhatsApp</a>";
+                const responseText = "Para brindarte información específica sobre **amortizaciones, cuotas y simulaciones**, te daremos atención directa en nuestro canal de WhatsApp. Allí calculamos tu capacidad de endeudamiento en tiempo real con las tasas de los bancos y te generamos tu plan de pagos:<br/><br/><a href='https://wa.me/573167443613?text=Hola,%20me%20gustar%C3%ADa%20hacer%20una%20simulaci%C3%B3n%20y%20conocer%20los%20detalles%20de%20amortizaci%C3%B3n%20para%20un%20cr%C3%A9dito.' target='_blank' rel='noopener noreferrer' class='whatsapp-chat-link' style='display:inline-block; background-color:#25d366; color:white; padding:0.6rem 1.2rem; border-radius:20px; text-decoration:none; font-weight:bold; margin-top:0.5rem; text-align:center; box-shadow:0 4px 10px rgba(37,211,102,0.3)'>Escribir por WhatsApp</a>";
                 setMessages(prev => [...prev, {
                     text: responseText,
                     sender: 'bot',
                     options: [
-                        { label: '🏠 Volver al menú', value: 'menu' }
+                        { label: 'Volver al menú', value: 'menu' }
                     ]
                 }]);
             } else if (match && hasRateKeywords) {
@@ -212,8 +212,8 @@ const Chatbot = () => {
                     text: responseText,
                     sender: 'bot',
                     options: [
-                        { label: '💬 Consultar viabilidad en WhatsApp', value: 'whatsapp' },
-                        { label: '🏠 Volver al menú', value: 'menu' }
+                        { label: 'Consultar viabilidad en WhatsApp', value: 'whatsapp' },
+                        { label: 'Volver al menú', value: 'menu' }
                     ]
                 }]);
             } else if (["CALCULAR TASA", "CONVERTIR TASA", "CALCULADORA DE TASA", "CALCULAR LA TASA", "CONVERSION DE TASA", "CONVERSIÓN DE TASA", "CONVERSOR DE TASA"].some(phrase => textUpper.includes(phrase))) {
@@ -222,10 +222,10 @@ const Chatbot = () => {
                     text: responseText,
                     sender: 'bot',
                     options: [
-                        { label: '📈 Convertir 12% EA', value: 'calc_12_EA' },
-                        { label: '📈 Convertir 1.5% MV', value: 'calc_1.5_MV' },
-                        { label: '📈 Convertir 2.0% TV', value: 'calc_2.0_TV' },
-                        { label: '🏠 Volver al menú', value: 'menu' }
+                        { label: 'Convertir 12% EA', value: 'calc_12_EA' },
+                        { label: 'Convertir 1.5% MV', value: 'calc_1.5_MV' },
+                        { label: 'Convertir 2.0% TV', value: 'calc_2.0_TV' },
+                        { label: 'Volver al menú', value: 'menu' }
                     ]
                 }]);
             } else {
@@ -242,9 +242,9 @@ const Chatbot = () => {
                         text: responseText,
                         sender: 'bot',
                         options: [
-                            { label: '💬 Preguntar detalles por WhatsApp', value: 'whatsapp' },
-                            { label: '📖 Ver otras definiciones', value: 'definiciones' },
-                            { label: '🏠 Volver al menú', value: 'menu' }
+                            { label: 'Preguntar detalles por WhatsApp', value: 'whatsapp' },
+                            { label: 'Ver otras definiciones', value: 'definiciones' },
+                            { label: 'Volver al menú', value: 'menu' }
                         ]
                     }]);
                 } else {

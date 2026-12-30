@@ -72,8 +72,8 @@ function PropertyDetail() {
                         <h1 style={{ color: 'var(--azul-oscuro)', fontSize: '2.5rem', marginBottom: '0.5rem', lineHeight: '1.2' }}>
                             {property.titulo}
                         </h1>
-                        <p style={{ fontSize: '1.2rem', color: '#666', marginBottom: '1rem' }}>
-                            📍 {property.ubicacion.referencia} — {property.ubicacion.ciudad}, {property.ubicacion.departamento}
+                        <p style={{ fontSize: '1.1rem', color: 'var(--text-muted)', marginBottom: '1rem' }}>
+                            {property.ubicacion.referencia} — {property.ubicacion.ciudad}, {property.ubicacion.departamento}
                         </p>
                         <h2 style={{ color: 'var(--mostaza)', fontSize: '2rem', fontWeight: 'bold' }}>
                             {property.precioFormateado}
@@ -106,51 +106,43 @@ function PropertyDetail() {
                             </h3>
                             <div className="prop-detail-specs">
                                 <div className="spec-item glass" style={{ padding: '1rem', textAlign: 'center', borderRadius: '10px', color: '#333' }}>
-                                    <span style={{ fontSize: '1.5rem', display: 'block' }}>📐</span>
-                                    <strong style={{ color: 'var(--azul-oscuro)' }}>Área</strong>
-                                    <p style={{ fontWeight: '600' }}>{property.caracteristicas.area} m²</p>
+                                    <strong style={{ color: 'var(--azul-oscuro)', display: 'block', fontSize: '0.8rem', textTransform: 'uppercase', letterSpacing: '0.5px', marginBottom: '4px' }}>Área</strong>
+                                    <p style={{ fontWeight: '700', fontSize: '1.15rem', margin: 0 }}>{property.caracteristicas.area} m²</p>
                                 </div>
                                 <div className="spec-item glass" style={{ padding: '1rem', textAlign: 'center', borderRadius: '10px', color: '#333' }}>
-                                    <span style={{ fontSize: '1.5rem', display: 'block' }}>🛏️</span>
-                                    <strong style={{ color: 'var(--azul-oscuro)' }}>Habitaciones</strong>
-                                    <p style={{ fontWeight: '600' }}>{property.caracteristicas.habitaciones || 'N/A'}</p>
+                                    <strong style={{ color: 'var(--azul-oscuro)', display: 'block', fontSize: '0.8rem', textTransform: 'uppercase', letterSpacing: '0.5px', marginBottom: '4px' }}>Habitaciones</strong>
+                                    <p style={{ fontWeight: '700', fontSize: '1.15rem', margin: 0 }}>{property.caracteristicas.habitaciones || 'N/A'}</p>
                                 </div>
                                 <div className="spec-item glass" style={{ padding: '1rem', textAlign: 'center', borderRadius: '10px', color: '#333' }}>
-                                    <span style={{ fontSize: '1.5rem', display: 'block' }}>🚿</span>
-                                    <strong style={{ color: 'var(--azul-oscuro)' }}>Baños</strong>
-                                    <p style={{ fontWeight: '600' }}>{property.caracteristicas.banos || 'N/A'}</p>
+                                    <strong style={{ color: 'var(--azul-oscuro)', display: 'block', fontSize: '0.8rem', textTransform: 'uppercase', letterSpacing: '0.5px', marginBottom: '4px' }}>Baños</strong>
+                                    <p style={{ fontWeight: '700', fontSize: '1.15rem', margin: 0 }}>{property.caracteristicas.banos || 'N/A'}</p>
                                 </div>
                                 <div className="spec-item glass" style={{ padding: '1rem', textAlign: 'center', borderRadius: '10px', color: '#333' }}>
-                                    <span style={{ fontSize: '1.5rem', display: 'block' }}>⭐</span>
-                                    <strong style={{ color: 'var(--azul-oscuro)' }}>Estrato</strong>
-                                    <p style={{ fontWeight: '600' }}>{property.caracteristicas.estrato || 'N/A'}</p>
+                                    <strong style={{ color: 'var(--azul-oscuro)', display: 'block', fontSize: '0.8rem', textTransform: 'uppercase', letterSpacing: '0.5px', marginBottom: '4px' }}>Estrato</strong>
+                                    <p style={{ fontWeight: '700', fontSize: '1.15rem', margin: 0 }}>{property.caracteristicas.estrato || 'N/A'}</p>
                                 </div>
                                 {property.caracteristicas.parqueadero && (
                                     <div className="spec-item glass" style={{ padding: '1rem', textAlign: 'center', borderRadius: '10px', color: '#333' }}>
-                                        <span style={{ fontSize: '1.5rem', display: 'block' }}>🚗</span>
-                                        <strong style={{ color: 'var(--azul-oscuro)' }}>Parqueadero</strong>
-                                        <p style={{ fontWeight: '600' }}>{typeof property.caracteristicas.parqueadero === 'string' ? property.caracteristicas.parqueadero : 'Privado'}</p>
+                                        <strong style={{ color: 'var(--azul-oscuro)', display: 'block', fontSize: '0.8rem', textTransform: 'uppercase', letterSpacing: '0.5px', marginBottom: '4px' }}>Parqueadero</strong>
+                                        <p style={{ fontWeight: '700', fontSize: '1.15rem', margin: 0 }}>{typeof property.caracteristicas.parqueadero === 'string' ? property.caracteristicas.parqueadero : 'Privado'}</p>
                                     </div>
                                 )}
                                 {property.caracteristicas.cuartoUtil && (
                                     <div className="spec-item glass" style={{ padding: '1rem', textAlign: 'center', borderRadius: '10px', color: '#333' }}>
-                                        <span style={{ fontSize: '1.5rem', display: 'block' }}>📦</span>
-                                        <strong style={{ color: 'var(--azul-oscuro)' }}>Cuarto Útil</strong>
-                                        <p style={{ fontWeight: '600' }}>Sí</p>
+                                        <strong style={{ color: 'var(--azul-oscuro)', display: 'block', fontSize: '0.8rem', textTransform: 'uppercase', letterSpacing: '0.5px', marginBottom: '4px' }}>Cuarto Útil</strong>
+                                        <p style={{ fontWeight: '700', fontSize: '1.15rem', margin: 0 }}>Sí</p>
                                     </div>
                                 )}
                                 {property.caracteristicas.administracion && (
                                     <div className="spec-item glass" style={{ padding: '1rem', textAlign: 'center', borderRadius: '10px', color: '#333' }}>
-                                        <span style={{ fontSize: '1.5rem', display: 'block' }}>📋</span>
-                                        <strong style={{ color: 'var(--azul-oscuro)' }}>Administración</strong>
-                                        <p style={{ fontWeight: '600' }}>${property.caracteristicas.administracion.toLocaleString()}</p>
+                                        <strong style={{ color: 'var(--azul-oscuro)', display: 'block', fontSize: '0.8rem', textTransform: 'uppercase', letterSpacing: '0.5px', marginBottom: '4px' }}>Administración</strong>
+                                        <p style={{ fontWeight: '700', fontSize: '1.15rem', margin: 0 }}>${property.caracteristicas.administracion.toLocaleString()}</p>
                                     </div>
                                 )}
                                 {property.caracteristicas.piso && (
                                     <div className="spec-item glass" style={{ padding: '1rem', textAlign: 'center', borderRadius: '10px', color: '#333' }}>
-                                        <span style={{ fontSize: '1.5rem', display: 'block' }}>🏢</span>
-                                        <strong style={{ color: 'var(--azul-oscuro)' }}>Piso</strong>
-                                        <p style={{ fontWeight: '600' }}>{property.caracteristicas.piso}</p>
+                                        <strong style={{ color: 'var(--azul-oscuro)', display: 'block', fontSize: '0.8rem', textTransform: 'uppercase', letterSpacing: '0.5px', marginBottom: '4px' }}>Piso</strong>
+                                        <p style={{ fontWeight: '700', fontSize: '1.15rem', margin: 0 }}>{property.caracteristicas.piso}</p>
                                     </div>
                                 )}
                             </div>
@@ -185,7 +177,7 @@ function PropertyDetail() {
                                     className="btn btn-primary"
                                     style={{ width: '100%', marginBottom: '1rem', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.5rem' }}
                                 >
-                                    💬 Contactar por WhatsApp
+                                    Contactar por WhatsApp
                                 </a>
 
                                 <div className="prop-share" style={{ borderTop: '1px solid #ddd', paddingTop: '1.5rem', marginTop: '1.5rem' }}>

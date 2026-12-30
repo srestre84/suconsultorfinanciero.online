@@ -67,9 +67,10 @@ const RateCalculator = () => {
                                 alert('Link de calculadora copiado');
                             }
                         }}
-                        style={{ background: 'none', border: 'none', color: 'var(--mostaza)', cursor: 'pointer', fontSize: '0.9rem', fontWeight: 'bold', textDecoration: 'underline', padding: 0 }}
+                        style={{ background: 'none', border: 'none', color: 'var(--mostaza)', cursor: 'pointer', fontSize: '0.9rem', fontWeight: 'bold', textDecoration: 'underline', padding: 0, display: 'inline-flex', alignItems: 'center', gap: '6px' }}
                     >
-                        🔗 Compartir herramienta
+                        <CorporateIcon name="share" size={15} color="gold" />
+                        Compartir herramienta
                     </button>
                 </div>
             </div>

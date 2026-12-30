@@ -58,6 +58,33 @@ const Hero = () => {
                             <span className="stat-label">Años de Trayectoria</span>
                         </div>
                     </div>
+
+                    <div
+                        className="animate-fade-in delay-3"
+                        style={{
+                            marginTop: '2rem',
+                            display: 'flex',
+                            justifyContent: 'center',
+                            flexWrap: 'wrap',
+                            gap: '1.25rem',
+                            fontSize: '0.88rem',
+                            color: 'var(--text-muted)',
+                            fontWeight: 500
+                        }}
+                    >
+                        <span style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}>
+                            <CorporateIcon name="shield" size={16} color="blue" />
+                            Validación directa ante bancos
+                        </span>
+                        <span style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}>
+                            <CorporateIcon name="lock" size={16} color="gold" />
+                            Desembolso directo del banco
+                        </span>
+                        <span style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}>
+                            <CorporateIcon name="building" size={16} color="blue" />
+                            Cobertura en toda Colombia
+                        </span>
+                    </div>
                 </div>
             </div>
             

@@ -65,7 +65,7 @@ https://suconsultorfinanciero.online/`;
                 {/* BANNER PARA COMPARTIR PORTAFOLIO COMPLETO EN ESTADOS DE WHATSAPP */}
                 <div className="services-share-banner glass animate-fade-in">
                     <div className="services-share-content">
-                        <span className="services-share-tag">📲 ESTADOS DE WHATSAPP Y REDES</span>
+                        <span className="services-share-tag">ESTADOS DE WHATSAPP Y REDES</span>
                         <h3 className="services-share-headline">Comparte todo nuestro portafolio de servicios</h3>
                         <p className="services-share-subtext">
                             Comparte en tu Estado de WhatsApp: incluye la tarjeta visual oficial, la lista completa de créditos y el enlace directo a la página web cumpliendo con el límite de texto.
@@ -76,15 +76,19 @@ https://suconsultorfinanciero.online/`;
                             onClick={handleSharePortfolio}
                             className="btn-share-portfolio-ws"
                             title="Compartir portafolio en tu Estado de WhatsApp"
+                            style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px' }}
                         >
-                            📱 Compartir en mi Estado de WhatsApp
+                            <CorporateIcon name="share" size={16} color="white" />
+                            Compartir en Estado de WhatsApp
                         </button>
                         <button 
                             onClick={handleCopyPortfolio}
                             className="btn-copy-portfolio"
                             title="Copiar texto con lista de servicios y enlace listo para pegar"
+                            style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px' }}
                         >
-                            {portfolioCopied ? '¡Texto Copiado! 📋' : 'Copiar Texto y Enlace 📋'}
+                            <CorporateIcon name="clipboard" size={16} color="blue" />
+                            {portfolioCopied ? 'Texto Copiado' : 'Copiar Texto y Enlace'}
                         </button>
                     </div>
                 </div>
@@ -141,7 +145,7 @@ https://suconsultorfinanciero.online/`;
                                             fontSize: '0.95rem'
                                         }}
                                     >
-                                        <span style={{ fontSize: '1.1rem' }}>🔍</span> Ver más detalles
+                                        <CorporateIcon name="search" size={16} color="gold" /> Ver más detalles
                                     </Link>
                                     <button 
                                         onClick={(e) => handleShare(e, service)}
@@ -192,7 +196,9 @@ https://suconsultorfinanciero.online/`;
                         className="service-card service-card--link glass animate-fade-in delay-5"
                         style={{ textDecoration: 'none' }}
                     >
-                        <div className="service-icon">🏢</div>
+                        <div className="service-icon">
+                            <CorporateIcon name="building" size={48} color="blue" />
+                        </div>
                         <h3>Apartamentos y lotes en venta</h3>
                         <p>Encuentra propiedades seleccionadas con asesoría financiera incluida. ¡Tenemos inmuebles disponibles ahora!</p>
                         
@@ -228,7 +234,7 @@ https://suconsultorfinanciero.online/`;
                                 gap: '6px',
                                 alignSelf: 'center'
                             }}>
-                                ✨ Oportunidades exclusivas
+                                <CorporateIcon name="sparkles" size={14} color="gold" /> Oportunidades exclusivas
                             </span>
                         </div>
                     </Link>

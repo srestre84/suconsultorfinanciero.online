@@ -107,7 +107,7 @@ function ServiceDetail() {
 
                     <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '1.5rem' }}>
                         <a href={whatsappConsultUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary btn-lg" style={{ padding: '1.2rem 3rem', fontSize: '1.2rem' }}>
-                            💬 Consultar por WhatsApp
+                            Consultar por WhatsApp
                         </a>
                     </div>
                 </div>

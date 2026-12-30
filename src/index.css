@@ -1,20 +1,20 @@
 @import './styles/corporateIcons.css';
 
 :root {
-  --azul-claro: #e6f0ff;
-  --azul-oscuro: #002B5b;
-  --blanco: rgba(255, 255, 255, 0.9);
+  --azul-claro: #e8eff8;
+  --azul-oscuro: #0a2540;
+  --blanco: rgba(255, 255, 255, 0.94);
   --blanco-puro: #ffffff;
-  --dorado: #ffd700;
-  --mostaza: #e1ad01;
+  --dorado: #d4a62a;
+  --mostaza: #c59316;
 
-  /* Theming Variables */
-  --bg-gradient: linear-gradient(135deg, #f0f7ff 0%, #e6f0ff 100%);
-  --text-main: #1c1c1c;
-  --text-muted: #4a5568;
-  --glass-bg: rgba(255, 255, 255, 0.7);
-  --glass-border: rgba(255, 255, 255, 0.5);
-  --shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+  /* Theming Variables - Banca Privada / Sobrio */
+  --bg-gradient: linear-gradient(180deg, #f8fafc 0%, #eff4fa 100%);
+  --text-main: #0f172a;
+  --text-muted: #475569;
+  --glass-bg: rgba(255, 255, 255, 0.88);
+  --glass-border: rgba(15, 23, 42, 0.08);
+  --shadow: 0 10px 30px -12px rgba(10, 37, 64, 0.12), 0 2px 6px rgba(10, 37, 64, 0.04);
 }
 
 body.dark-mode {
@@ -105,12 +105,15 @@ html, body {
 h1,
 h2,
 h3 {
+  font-family: 'Plus Jakarta Sans', 'Inter', 'Segoe UI', sans-serif;
   color: var(--azul-oscuro);
   line-height: 1.2;
+  letter-spacing: -0.02em;
 }
 
 h2 {
-  font-size: 2.5rem;
+  font-size: clamp(1.85rem, 3.2vw, 2.35rem);
+  font-weight: 800;
   margin-bottom: 2rem;
   text-align: center;
   position: relative;
@@ -122,8 +125,8 @@ h2::after {
   bottom: -10px;
   left: 50%;
   transform: translateX(-50%);
-  width: 60px;
-  height: 4px;
+  width: 48px;
+  height: 3px;
   background-color: var(--mostaza);
   border-radius: 2px;
 }

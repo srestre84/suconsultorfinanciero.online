@@ -187,7 +187,7 @@ const PropertyCard = ({ property }) => {
                         className="btn btn-outline"
                         style={{ width: '100%', textAlign: 'center', padding: '0.8rem' }}
                     >
-                        🔍 Ver detalles completos
+                        Ver detalles completos
                     </Link>
                     <a
                         href={whatsappUrl}
@@ -196,7 +196,7 @@ const PropertyCard = ({ property }) => {
                         className="prop-card-btn"
                         style={{ margin: 0 }}
                     >
-                        💬 Consultar por WhatsApp
+                        Consultar por WhatsApp
                     </a>
                 </div>
             </div>

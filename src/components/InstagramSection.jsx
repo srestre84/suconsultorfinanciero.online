@@ -8,7 +8,11 @@ const InstagramSection = () => {
                 <div className="insta-card glass">
                     <div className="insta-header">
                         <div className="insta-icon-wrapper">
-                            <span className="insta-icon">📸</span>
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                                <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                            </svg>
                         </div>
                         <div className="insta-text">
                             <h2>Síguenos en Instagram</h2>
@@ -28,10 +32,9 @@ const InstagramSection = () => {
                     <div className="insta-grid">
                         {[1, 2, 3, 4].map(i => (
                             <div key={i} className="insta-grid-item">
-                                <img src={`/instagram/post${i}.png?v=1`} alt={`Instagram post ${i}`} />
+                                <img src={`/instagram/post${i}.png?v=1`} alt={`Instagram post ${i}`} loading="lazy" />
                                 <div className="insta-grid-overlay">
-                                    <span>❤️</span>
-                                    <span>💬</span>
+                                    <span style={{ fontSize: '0.85rem', fontWeight: 700, letterSpacing: '0.5px', textTransform: 'uppercase' }}>Ver publicación</span>
                                 </div>
                             </div>
                         ))}

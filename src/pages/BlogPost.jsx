@@ -88,8 +88,8 @@ function BlogPost() {
                             {post.title}
                         </h1>
                         <div style={{ fontSize: '0.9rem', color: '#666', marginBottom: '2rem', display: 'flex', gap: '1rem', alignItems: 'center', flexWrap: 'wrap' }}>
-                            <span style={{ fontWeight: 'bold' }}>✍️ {post.author}</span>
-                            <span>📅 {post.date}</span>
+                            <span style={{ fontWeight: 'bold' }}>Por {post.author}</span>
+                            <span>• {post.date}</span>
                             
                             {/* Compartir */}
                             <div className="prop-share" style={{ borderTop: 'none', padding: 0, margin: 0 }}>
@@ -275,7 +275,7 @@ function BlogPost() {
                                     cursor: 'pointer'
                                 }}
                             >
-                                📱 Diagnóstico Financiero Gratis
+                                Solicitar Diagnóstico Financiero Gratis
                             </a>
                         </div>
                     )}

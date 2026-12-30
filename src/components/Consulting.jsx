@@ -74,9 +74,10 @@ const Consulting = () => {
                         href="https://wa.me/573167443613?text=Hola,%20Sebastián.%20Me%20gustaría%20agendar%20una%20consultoría%20financiera%20para%20evaluar%20mi%20caso."
                         target="_blank"
                         rel="noopener noreferrer"
-                        style={{ display: 'inline-block', fontSize: '1.2rem', padding: '1rem 2.5rem', backgroundColor: 'var(--azul-oscuro)', color: '#ffffff', fontWeight: 'bold', borderRadius: '30px', textDecoration: 'none', boxShadow: '0 4px 15px rgba(0, 43, 91, 0.4)', transition: 'transform 0.2s ease' }}
+                        style={{ display: 'inline-flex', alignItems: 'center', gap: '10px', fontSize: '1.15rem', padding: '1rem 2.5rem', backgroundColor: 'var(--azul-oscuro)', color: '#ffffff', fontWeight: 'bold', borderRadius: '30px', textDecoration: 'none', boxShadow: '0 4px 15px rgba(0, 43, 91, 0.4)', transition: 'transform 0.2s ease' }}
                     >
-                        Haz clic aquí para tu diagnóstico gratuito 📱
+                        <CorporateIcon name="chat" size={18} color="white" />
+                        Solicitar Diagnóstico Gratuito
                     </a>
                 </div>
             </div>

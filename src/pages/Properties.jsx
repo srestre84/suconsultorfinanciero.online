@@ -1,6 +1,7 @@
 import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import PropertyCard from '../components/PropertyCard';
+import CorporateIcon from '../components/CorporateIcon';
 import { properties } from '../data/properties';
 import './Properties.css';
 
@@ -65,7 +66,7 @@ function Properties() {
             <section className="section-padding container">
                 {disponibles.length > 0 ? (
                     <>
-                        <h3 className="prop-section-label">🟢 Disponibles ({disponibles.length})</h3>
+                        <h3 className="prop-section-label">Disponibles ({disponibles.length})</h3>
                         <div className="prop-grid">
                             {disponibles.map(prop => (
                                 <PropertyCard key={prop.id} property={prop} />
@@ -74,7 +75,7 @@ function Properties() {
                     </>
                 ) : (
                     <div className="prop-empty glass">
-                        <span>🔔</span>
+                        <CorporateIcon name="home" size={32} color="blue" />
                         <p>Pronto tendremos nuevas propiedades disponibles. ¡Vuelve pronto!</p>
                     </div>
                 )}
@@ -83,7 +84,7 @@ function Properties() {
                 {vendidos.length > 0 && (
                     <div style={{ marginTop: '4rem' }}>
                         <h3 className="prop-section-label" style={{ opacity: 0.6 }}>
-                            ✅ Vendidos / No disponibles
+                            Vendidos / No disponibles
                         </h3>
                         <div className="prop-grid prop-grid--sold">
                             {vendidos.map(prop => (
@@ -97,7 +98,9 @@ function Properties() {
             {/* Banner asesoría */}
             <section className="section-padding container">
                 <div className="prop-advisory-banner glass animate-fade-in">
-                    <div className="prop-advisory-icon">🏦</div>
+                    <div className="prop-advisory-icon">
+                        <CorporateIcon name="building" size={36} color="blue" />
+                    </div>
                     <div>
                         <h3>¿Necesitas financiación?</h3>
                         <p>

@@ -182,11 +182,11 @@ const Testimonials = () => {
                         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', marginTop: '1.5rem', paddingTop: '1rem', borderTop: '1px solid rgba(0,0,0,0.05)' }}>
                             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.8rem', fontSize: '0.8rem' }}>
                                 <span style={{ width: '100%', fontWeight: '700', color: 'var(--azul-oscuro)', marginBottom: '0.2rem' }}>
-                                    📦 {testimonial.productType || 'Asesoría General'}
+                                    {testimonial.productType || 'Asesoría General'}
                                 </span>
-                                <span>😊 Sat: {testimonial.criteria?.satisfaction}/5</span>
-                                <span>🤝 Amab: {testimonial.criteria?.kindness}/5</span>
-                                <span>⏱️ Tiem: {testimonial.criteria?.time}/5</span>
+                                <span>Satisfacción: {testimonial.criteria?.satisfaction}/5</span>
+                                <span>Atención: {testimonial.criteria?.kindness}/5</span>
+                                <span>Agilidad: {testimonial.criteria?.time}/5</span>
                             </div>
                             {testimonial.isFreeService && (
                                 <span style={{ fontSize: '0.75rem', background: 'var(--mostaza)', color: 'white', padding: '2px 8px', borderRadius: '20px', fontWeight: '600' }}>

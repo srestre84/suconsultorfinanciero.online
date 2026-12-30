@@ -79,7 +79,7 @@ const RateService = () => {
             <section className="section-padding container">
                 <div className="rate-header animate-fade-in">
                     <span className="section-subtitle">Tu opinión cuenta</span>
-                    <h1 className="section-title">Valora tu Experiencia 🏠</h1>
+                    <h1 className="section-title">Valora tu Experiencia</h1>
                     <p>Queremos saber cómo fue tu proceso con Sebastián. Tu reseña nos ayuda a seguir democratizando el acceso a la banca.</p>
                 </div>
 
@@ -154,11 +154,11 @@ const RateService = () => {
                                         value={productType} 
                                         onChange={(e) => setProductType(e.target.value)}
                                     >
-                                        <option value="Vivienda">Vivienda 🏠</option>
-                                        <option value="Vehículo">Vehículo 🚗</option>
-                                        <option value="Libre Inversión">Libre Inversión 💰</option>
-                                        <option value="Compra de Cartera">Compra de Cartera 📉</option>
-                                        <option value="Otros">Otros ⚙️</option>
+                                        <option value="Vivienda">Vivienda</option>
+                                        <option value="Vehículo">Vehículo</option>
+                                        <option value="Libre Inversión">Libre Inversión</option>
+                                        <option value="Compra de Cartera">Compra de Cartera</option>
+                                        <option value="Otros">Otros</option>
                                     </select>
                                 </div>
                             </div>

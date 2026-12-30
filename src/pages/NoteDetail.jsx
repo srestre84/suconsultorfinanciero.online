@@ -95,7 +95,7 @@ function NoteDetail() {
                             rel="noopener noreferrer" 
                             className="btn-share-whatsapp"
                         >
-                            📱 Compartir en mi Estado de WhatsApp
+                            Compartir en Estado de WhatsApp
                         </a>
                         <a 
                             href={note.imageUrl} 
@@ -103,10 +103,10 @@ function NoteDetail() {
                             className="btn-share-download"
                             title="Descargar imagen en alta resolución para subir directamente como foto a tu Estado de WhatsApp"
                         >
-                            📥 Descargar Póster para Estado
+                            Descargar Póster para Estado
                         </a>
                         <button onClick={handleCopyLink} className="btn-share-copy">
-                            {copied ? '¡Enlace Copiado! 📋' : 'Copiar Enlace Directo 🔗'}
+                            {copied ? 'Enlace Copiado' : 'Copiar Enlace Directo'}
                         </button>
                     </div>
                 </div>
@@ -130,31 +130,31 @@ function NoteDetail() {
 
                     <div className="services-grid-notes">
                         <div className="service-card-mini">
-                            <div className="service-icon">💳</div>
+                            <div className="service-icon"><CorporateIcon name="trending-down" size={36} color="blue" /></div>
                             <h3>Compra de Cartera</h3>
                             <p>Unifica tus tarjetas y créditos costosos en una sola cuota con tasas de interés reducidas.</p>
-                            <Link to="/servicios/libre-inversion" className="service-link-btn">Saber más →</Link>
+                            <Link to="/servicios/compra-cartera" className="service-link-btn">Saber más →</Link>
                         </div>
 
                         <div className="service-card-mini">
-                            <div className="service-icon">🏡</div>
+                            <div className="service-icon"><CorporateIcon name="home" size={36} color="blue" /></div>
                             <h3>Crédito Hipotecario & Leasing</h3>
                             <p>Financiación para compra de vivienda nueva, usada o sobre planos con las mejores condiciones.</p>
-                            <Link to="/servicios/inmuebles" className="service-link-btn">Saber más →</Link>
+                            <Link to="/servicios/hipotecario" className="service-link-btn">Saber más →</Link>
                         </div>
 
                         <div className="service-card-mini">
-                            <div className="service-icon">💵</div>
+                            <div className="service-icon"><CorporateIcon name="briefcase" size={36} color="gold" /></div>
                             <h3>Libre Inversión / Libranza</h3>
                             <p>Liquidez inmediata para proyectos personales o inversión sin tramitología compleja.</p>
                             <Link to="/servicios/libre-inversion" className="service-link-btn">Saber más →</Link>
                         </div>
 
                         <div className="service-card-mini">
-                            <div className="service-icon">🏗️</div>
+                            <div className="service-icon"><CorporateIcon name="construction" size={36} color="blue" /></div>
                             <h3>Crédito Constructor</h3>
                             <p>Financia la construcción de tu casa ideal en lote propio o parcelación.</p>
-                            <Link to="/servicios/constructor" className="service-link-btn">Saber más →</Link>
+                            <Link to="/servicios/construccion" className="service-link-btn">Saber más →</Link>
                         </div>
                     </div>
                 </div>
