@@ -44,7 +44,7 @@ const WhyConsultant = () => {
                     </div>
 
                     <div className="why-card glass highlighted-card">
-                        <div className="why-card-icon"><CorporateIcon name="handshake" size={42} color="gold" /></div>
+                        <div className="why-card-icon"><CorporateIcon name="check" size={42} color="gold" /></div>
                         <h3>Asesoría Sin Costo</h3>
                         <p>
                             Recibes acompañamiento experto y personalizado de principio a fin con 

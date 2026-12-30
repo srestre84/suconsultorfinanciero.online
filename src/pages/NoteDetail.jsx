@@ -167,7 +167,7 @@ function NoteDetail() {
                     <div className="values-grid">
                         <div className="value-item">
                             <div className="value-check">
-                                <CorporateIcon name="handshake" size={24} color="gold" />
+                                <CorporateIcon name="check" size={24} color="gold" />
                             </div>
                             <div>
                                 <h4>Asesoría 100% Gratuita</h4>
