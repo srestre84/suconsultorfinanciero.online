@@ -172,8 +172,8 @@ https://suconsultorfinanciero.online/`;
                                     opacity: 0.8,
                                     fontWeight: '600',
                                     textAlign: 'center',
-                                    backgroundColor: '#25D36620',
-                                    color: '#128C7E',
+                                    backgroundColor: 'rgba(10, 37, 64, 0.08)',
+                                    color: '#0a2540',
                                     padding: '5px 12px',
                                     borderRadius: '20px',
                                     display: 'flex',
@@ -197,7 +197,7 @@ https://suconsultorfinanciero.online/`;
                         style={{ textDecoration: 'none' }}
                     >
                         <div className="service-icon">
-                            <CorporateIcon name="building" size={48} color="blue" />
+                            <CorporateIcon name="home" size={48} color="blue" />
                         </div>
                         <h3>Apartamentos y lotes en venta</h3>
                         <p>Encuentra propiedades seleccionadas con asesoría financiera incluida. ¡Tenemos inmuebles disponibles ahora!</p>
@@ -224,9 +224,9 @@ https://suconsultorfinanciero.online/`;
                             
                             <span style={{ 
                                 fontSize: '0.75rem', 
-                                color: '#128C7E',
+                                color: '#9a700e',
                                 fontWeight: '600',
-                                backgroundColor: '#25D36615',
+                                backgroundColor: 'rgba(197, 147, 22, 0.12)',
                                 padding: '4px 12px',
                                 borderRadius: '20px',
                                 display: 'flex',

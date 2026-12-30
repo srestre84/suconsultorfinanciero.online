@@ -67,7 +67,7 @@
 .prop-badge--available {
     top: 12px;
     left: 12px;
-    background: #22c55e;
+    background: #0a2540;
     color: #fff;
 }
 
@@ -177,7 +177,7 @@
     display: block;
     margin-top: 1rem;
     padding: 0.85rem 1.5rem;
-    background: linear-gradient(135deg, #25D366, #128C7E);
+    background: linear-gradient(135deg, #0a2540, #163a5f);
     color: #fff;
     text-align: center;
     border-radius: 14px;
@@ -186,13 +186,13 @@
     font-size: 0.95rem;
     letter-spacing: 0.02em;
     transition: opacity 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
-    box-shadow: 0 4px 14px rgba(37, 211, 102, 0.35);
+    box-shadow: 0 4px 14px rgba(10, 37, 64, 0.25);
 }
 
 .prop-card-btn:hover {
     opacity: 0.93;
     transform: translateY(-2px);
-    box-shadow: 0 8px 20px rgba(37, 211, 102, 0.4);
+    box-shadow: 0 8px 20px rgba(10, 37, 64, 0.35);
 }
 
 /* ---- Share ---- */
@@ -246,9 +246,9 @@
 }
 
 .prop-share-btn--ws:hover {
-    background: #25D366;
+    background: #0a2540;
     color: #fff;
-    border-color: #25D366;
+    border-color: #0a2540;
 }
 
 .prop-share-btn--fb:hover {

@@ -144,7 +144,7 @@
 }
 
 .btn-ws-quick {
-    background: #25D366;
+    background: #0a2540;
     color: #ffffff;
     width: 44px;
     height: 44px;
@@ -154,10 +154,11 @@
     justify-content: center;
     text-decoration: none;
     font-size: 1.2rem;
-    box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3);
-    transition: transform 0.2s ease;
+    box-shadow: 0 4px 10px rgba(10, 37, 64, 0.25);
+    transition: transform 0.2s ease, background-color 0.2s ease;
 }
 
 .btn-ws-quick:hover {
+    background: #163a5f;
     transform: scale(1.1);
 }

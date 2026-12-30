@@ -35,8 +35,8 @@
     font-size: 0.78rem;
     font-weight: 800;
     letter-spacing: 0.05em;
-    color: #128C7E;
-    background: rgba(37, 211, 102, 0.15);
+    color: var(--azul-oscuro);
+    background: rgba(10, 37, 64, 0.08);
     padding: 4px 12px;
     border-radius: 20px;
     margin-bottom: 0.6rem;
@@ -64,7 +64,7 @@
 }
 
 .btn-share-portfolio-ws {
-    background: #25D366;
+    background: var(--azul-oscuro, #0a2540);
     color: #ffffff;
     font-weight: 800;
     padding: 0.9rem 1.6rem;
@@ -75,38 +75,38 @@
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
-    box-shadow: 0 6px 18px rgba(37, 211, 102, 0.35);
+    box-shadow: 0 6px 18px rgba(10, 37, 64, 0.25);
     transition: all 0.3s ease;
     text-decoration: none;
 }
 
 .btn-share-portfolio-ws:hover {
-    background: #1eb956;
+    background: #163a5f;
     transform: translateY(-2px);
-    box-shadow: 0 10px 22px rgba(37, 211, 102, 0.5);
+    box-shadow: 0 10px 22px rgba(10, 37, 64, 0.35);
     color: #ffffff;
 }
 
 .btn-copy-portfolio {
-    background: var(--azul-oscuro);
-    color: var(--blanco-puro);
+    background: #ffffff;
+    color: var(--azul-oscuro, #0a2540);
     font-weight: 700;
     padding: 0.9rem 1.4rem;
     border-radius: 50px;
-    border: none;
+    border: 1.5px solid var(--azul-oscuro, #0a2540);
     font-size: 0.95rem;
     cursor: pointer;
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
     transition: all 0.3s ease;
-    box-shadow: 0 4px 15px rgba(0, 43, 91, 0.2);
+    box-shadow: 0 4px 15px rgba(10, 37, 64, 0.08);
 }
 
 .btn-copy-portfolio:hover {
-    background: #001f42;
+    background: #f1f5f9;
     transform: translateY(-2px);
-    color: #ffffff;
+    color: var(--azul-oscuro, #0a2540);
 }
 
 @media (max-width: 768px) {

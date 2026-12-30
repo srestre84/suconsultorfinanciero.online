@@ -186,7 +186,7 @@ function PropertyDetail() {
                                         <button 
                                             onClick={() => window.open(`https://wa.me/?text=${encodeURIComponent('¡Mira esta oportunidad! ' + currentUrl)}`, '_blank')}
                                             className="prop-share-btn prop-share-btn--ws"
-                                            style={{ background: '#25D366', color: 'white', width: '40px', height: '40px' }}
+                                            style={{ background: '#0a2540', color: 'white', width: '40px', height: '40px' }}
                                         >
                                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 1 1-7.6-7.6 8.38 8.38 0 0 1 3.8.9L22 7l-1.5 5.5Z"/></svg>
                                         </button>

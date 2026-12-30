@@ -60,8 +60,8 @@
     position: fixed;
     bottom: 30px;
     left: 30px;
-    background-color: #25D366;
-    /* Verde oficial de WhatsApp */
+    background-color: #0a2540;
+    /* Azul marino corporativo */
     color: white;
     border-radius: 50%;
     width: 60px;
@@ -70,12 +70,13 @@
     justify-content: center;
     align-items: center;
     text-decoration: none;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 4px 12px rgba(10, 37, 64, 0.3);
     z-index: 9999;
-    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.3s ease;
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.3s ease, background-color 0.3s ease;
 }
 
 .whatsapp-btn:hover {
+    background-color: #163a5f;
     transform: translateY(-5px) scale(1.1);
-    box-shadow: 0 8px 18px rgba(37, 211, 102, 0.5);
+    box-shadow: 0 8px 18px rgba(10, 37, 64, 0.45);
 }

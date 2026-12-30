@@ -223,14 +223,14 @@
 
 .debt-whatsapp-btn {
     flex-grow: 2;
-    background: #25d366;
+    background: #0a2540;
     color: white;
     padding: 1rem 1.5rem;
     border-radius: 12px;
     font-weight: bold;
     text-decoration: none;
     text-align: center;
-    box-shadow: 0 4px 10px rgba(37, 211, 102, 0.2);
+    box-shadow: 0 4px 10px rgba(10, 37, 64, 0.2);
     transition: all 0.3s ease;
     display: flex;
     align-items: center;
@@ -239,9 +239,9 @@
 }
 
 .debt-whatsapp-btn:hover {
-    background: #20ba5a;
+    background: #163a5f;
     transform: translateY(-2px);
-    box-shadow: 0 6px 15px rgba(37, 211, 102, 0.3);
+    box-shadow: 0 6px 15px rgba(10, 37, 64, 0.3);
 }
 
 .debt-share-btn {

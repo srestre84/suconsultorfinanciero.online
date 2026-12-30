@@ -44,8 +44,8 @@
 .prop-preview-badge {
     display: inline-block;
     padding: 0.5rem 1rem;
-    background: rgba(46, 204, 113, 0.1);
-    color: #2ecc71;
+    background: rgba(10, 37, 64, 0.08);
+    color: var(--azul-oscuro, #0a2540);
     border-radius: 20px;
     font-size: 0.85rem;
     font-weight: 600;

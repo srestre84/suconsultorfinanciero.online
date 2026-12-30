@@ -134,7 +134,7 @@
 }
 
 .btn-share-whatsapp {
-    background: #25D366;
+    background: #0a2540;
     color: #ffffff;
     font-weight: 800;
     padding: 1rem 2rem;
@@ -144,14 +144,14 @@
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
-    box-shadow: 0 8px 20px rgba(37, 211, 102, 0.35);
+    box-shadow: 0 8px 20px rgba(10, 37, 64, 0.25);
     transition: all 0.3s ease;
 }
 
 .btn-share-whatsapp:hover {
-    background: #1eb956;
+    background: #163a5f;
     transform: translateY(-2px);
-    box-shadow: 0 12px 25px rgba(37, 211, 102, 0.5);
+    box-shadow: 0 12px 25px rgba(10, 37, 64, 0.35);
     color: #ffffff;
 }
 
