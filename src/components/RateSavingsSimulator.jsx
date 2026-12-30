@@ -1,6 +1,11 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useEffect, useRef } from 'react';
 import CorporateIcon from './CorporateIcon';
 import { trackSimulatorEvent } from '../utils/analytics';
+import {
+    FALLBACK_MARKET_RATES,
+    fetchColombiaMarketRates,
+    formatCutoffDate
+} from '../utils/colombiaMarketRates';
 import './RateSavingsSimulator.css';
 
 const CREDIT_PRESETS = {
@@ -16,8 +21,10 @@ const CREDIT_PRESETS = {
         maxMonths: 240,
         stepMonths: 12,
         unit: 'años',
-        marketAvgEA: 13.0,
-        multibancaTargetEA: 10.4,
+        minRateEA: 9,
+        maxRateEA: 24,
+        marketAvgEA: FALLBACK_MARKET_RATES.rates.hipotecario.marketAvgEA,
+        multibancaTargetEA: FALLBACK_MARKET_RATES.rates.hipotecario.multibancaTargetEA,
         tip: 'En vivienda, bajar solo 2% E.A. puede ahorrarte decenas de millones en intereses a lo largo del plazo.'
     },
     compra_cartera: {
@@ -32,8 +39,10 @@ const CREDIT_PRESETS = {
         maxMonths: 84,
         stepMonths: 6,
         unit: 'meses',
-        marketAvgEA: 24.5,
-        multibancaTargetEA: 16.5,
+        minRateEA: 12,
+        maxRateEA: 36,
+        marketAvgEA: FALLBACK_MARKET_RATES.rates.compra_cartera.marketAvgEA,
+        multibancaTargetEA: FALLBACK_MARKET_RATES.rates.compra_cartera.multibancaTargetEA,
         tip: 'Unificar tarjetas de crédito y préstamos costosos en una tasa preferencial libera flujo de caja desde el primer mes.'
     },
     libre_inversion: {
@@ -48,8 +57,10 @@ const CREDIT_PRESETS = {
         maxMonths: 72,
         stepMonths: 6,
         unit: 'meses',
-        marketAvgEA: 23.5,
-        multibancaTargetEA: 17.2,
+        minRateEA: 12,
+        maxRateEA: 34,
+        marketAvgEA: FALLBACK_MARKET_RATES.rates.libre_inversion.marketAvgEA,
+        multibancaTargetEA: FALLBACK_MARKET_RATES.rates.libre_inversion.multibancaTargetEA,
         tip: 'Las tasas de libre inversión varían drásticamente entre bancos según tu perfil. Comparar evita sobrecostos innecesarios.'
     },
     libranza: {
@@ -64,8 +75,10 @@ const CREDIT_PRESETS = {
         maxMonths: 108,
         stepMonths: 6,
         unit: 'meses',
-        marketAvgEA: 19.5,
-        multibancaTargetEA: 14.2,
+        minRateEA: 10,
+        maxRateEA: 28,
+        marketAvgEA: FALLBACK_MARKET_RATES.rates.libranza.marketAvgEA,
+        multibancaTargetEA: FALLBACK_MARKET_RATES.rates.libranza.multibancaTargetEA,
         tip: 'Para empleados y pensionados, la libranza ofrece tasas preferenciales y mayor plazo sin necesidad de codeudor.'
     }
 };
@@ -90,17 +103,49 @@ const RateSavingsSimulator = ({ compact = false }) => {
     const [mode, setMode] = useState('existing'); // 'existing' | 'new'
     const [amount, setAmount] = useState(CREDIT_PRESETS.hipotecario.defaultAmount);
     const [months, setMonths] = useState(CREDIT_PRESETS.hipotecario.defaultMonths);
-    const [currentRateEA, setCurrentRateEA] = useState(CREDIT_PRESETS.hipotecario.marketAvgEA);
+    const [marketData, setMarketData] = useState(FALLBACK_MARKET_RATES);
+    const [loadingRates, setLoadingRates] = useState(true);
+    const [currentRateEA, setCurrentRateEA] = useState(FALLBACK_MARKET_RATES.rates.hipotecario.marketAvgEA);
+    const userEditedRateRef = useRef(false);
+    const creditTypeRef = useRef(creditType);
+    creditTypeRef.current = creditType;
 
-    const preset = CREDIT_PRESETS[creditType];
+    useEffect(() => {
+        let mounted = true;
+        fetchColombiaMarketRates()
+            .then((data) => {
+                if (!mounted || !data) return;
+                setMarketData(data);
+                if (!userEditedRateRef.current) {
+                    const liveAvg = data.rates?.[creditTypeRef.current]?.marketAvgEA;
+                    if (liveAvg) setCurrentRateEA(liveAvg);
+                }
+            })
+            .finally(() => {
+                if (mounted) setLoadingRates(false);
+            });
+        return () => {
+            mounted = false;
+        };
+    }, []);
+
+    const dynamicRates = marketData.rates?.[creditType] || FALLBACK_MARKET_RATES.rates[creditType];
+    const preset = {
+        ...CREDIT_PRESETS[creditType],
+        marketAvgEA: dynamicRates.marketAvgEA,
+        multibancaTargetEA: dynamicRates.multibancaTargetEA,
+        sfcProduct: dynamicRates.sfcProduct
+    };
 
     const handleCreditTypeChange = (type) => {
-        const next = CREDIT_PRESETS[type];
+        const nextBase = CREDIT_PRESETS[type];
+        const nextRates = marketData.rates?.[type] || FALLBACK_MARKET_RATES.rates[type];
+        userEditedRateRef.current = false;
         setCreditType(type);
-        setAmount(next.defaultAmount);
-        setMonths(next.defaultMonths);
-        setCurrentRateEA(next.marketAvgEA);
-        trackSimulatorEvent('select_product', { product: type, mode, amount: next.defaultAmount, months: next.defaultMonths });
+        setAmount(nextBase.defaultAmount);
+        setMonths(nextBase.defaultMonths);
+        setCurrentRateEA(nextRates.marketAvgEA);
+        trackSimulatorEvent('select_product', { product: type, mode, amount: nextBase.defaultAmount, months: nextBase.defaultMonths });
     };
 
     const simulation = useMemo(() => {
@@ -199,6 +244,20 @@ const RateSavingsSimulator = ({ compact = false }) => {
                 ))}
             </div>
 
+            {/* Indicador de fuente oficial dinámica (Superfinanciera de Colombia) */}
+            <div className="rss-market-source" aria-live="polite">
+                <span className={`rss-market-dot ${marketData.isLive ? 'rss-market-dot--live' : ''}`} />
+                <span>
+                    {loadingRates
+                        ? 'Actualizando tasas promedio del mercado colombiano (Superfinanciera)...'
+                        : (
+                            <>
+                                Tasas promedio ponderadas de bancos en Colombia · <strong>Superfinanciera</strong> (corte {formatCutoffDate(marketData.cutoffDate)})
+                            </>
+                        )}
+                </span>
+            </div>
+
             {/* Selector de Situación */}
             <div className="rss-mode-toggle">
                 <button
@@ -278,17 +337,20 @@ const RateSavingsSimulator = ({ compact = false }) => {
                         <input
                             id="rss-rate"
                             type="range"
-                            min="9"
-                            max="32"
-                            step="0.2"
+                            min={preset.minRateEA}
+                            max={preset.maxRateEA}
+                            step="0.1"
                             value={currentRateEA}
-                            onChange={(e) => setCurrentRateEA(Number(e.target.value))}
+                            onChange={(e) => {
+                                userEditedRateRef.current = true;
+                                setCurrentRateEA(Number(e.target.value));
+                            }}
                             className="rss-slider"
                         />
                         <div className="rss-range-ends">
-                            <span>9% E.A.</span>
-                            <span>Promedio mercado: ~{preset.marketAvgEA}% E.A.</span>
-                            <span>32% E.A.</span>
+                            <span>{preset.minRateEA}% E.A.</span>
+                            <span>Promedio bancos Colombia: ~{preset.marketAvgEA.toFixed(1)}% E.A.</span>
+                            <span>{preset.maxRateEA}% E.A.</span>
                         </div>
                     </div>
                 )}
@@ -376,7 +438,7 @@ const RateSavingsSimulator = ({ compact = false }) => {
                 </div>
 
                 <p className="rss-disclaimer">
-                    * Simulación referencial basada en amortización cuota fija sin seguros. Las tasas reales dependen de tu perfil crediticio, ingresos, plazo y políticas vigentes de cada entidad bancaria aliada. Nuestra asesoría y comparativa multibanca no tienen costo para ti.
+                    * Simulación referencial basada en amortización cuota fija sin seguros. Las tasas promedio del mercado se consultan dinámicamente desde los reportes semanales de la Superintendencia Financiera de Colombia (Datos Abiertos · {preset.sfcProduct}, corte {formatCutoffDate(marketData.cutoffDate)}). Las tasas reales dependen de tu perfil crediticio, ingresos, plazo y políticas vigentes de cada entidad bancaria aliada. Nuestra asesoría y comparativa multibanca no tienen costo para ti.
                 </p>
             </div>
         </div>

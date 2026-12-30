@@ -90,6 +90,49 @@ body.dark-mode .rss-product-tab.active {
     border-color: #2563eb;
 }
 
+.rss-market-source {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    align-self: center;
+    padding: 0.4rem 0.95rem;
+    border-radius: 999px;
+    background: rgba(10, 37, 64, 0.05);
+    border: 1px solid rgba(10, 37, 64, 0.1);
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    line-height: 1.35;
+    text-align: center;
+}
+
+.rss-market-source strong {
+    color: var(--azul-oscuro);
+}
+
+.rss-market-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--mostaza, #c59316);
+    flex-shrink: 0;
+}
+
+.rss-market-dot--live {
+    background: #1d4ed8;
+    box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.18);
+}
+
+body.dark-mode .rss-market-source {
+    background: rgba(255, 255, 255, 0.06);
+    border-color: rgba(255, 255, 255, 0.12);
+    color: #cbd5e1;
+}
+
+body.dark-mode .rss-market-source strong {
+    color: #f8fafc;
+}
+
 .rss-mode-toggle {
     display: grid;
     grid-template-columns: 1fr 1fr;
