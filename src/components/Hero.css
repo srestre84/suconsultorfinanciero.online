@@ -52,8 +52,8 @@
     height: 8px;
     background: var(--mostaza);
     border-radius: 50%;
-    box-shadow: 0 0 10px var(--mostaza);
-    animation: pulse 2s infinite;
+    box-shadow: 0 0 6px rgba(143, 111, 50, 0.45);
+    animation: pulse 2.5s infinite;
 }
 
 .hero-title {
@@ -72,7 +72,7 @@
 }
 
 .text-gradient {
-    background: linear-gradient(135deg, var(--azul-oscuro) 0%, #1d4ed8 100%);
+    background: linear-gradient(135deg, #0f2942 0%, #2c5282 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -89,8 +89,8 @@
     bottom: 5px;
     left: 0;
     width: 100%;
-    height: 8px;
-    background: rgba(225, 173, 1, 0.3);
+    height: 7px;
+    background: rgba(143, 111, 50, 0.22);
     z-index: -1;
     border-radius: 2px;
 }

@@ -1,31 +1,33 @@
 @import './styles/corporateIcons.css';
 
 :root {
-  --azul-claro: #e8eff8;
-  --azul-oscuro: #0a2540;
-  --blanco: rgba(255, 255, 255, 0.94);
+  --azul-claro: #edf2f7;
+  --azul-oscuro: #0f2942;
+  --blanco: rgba(255, 255, 255, 0.95);
   --blanco-puro: #ffffff;
-  --dorado: #d4a62a;
-  --mostaza: #c59316;
+  --dorado: #a88746;
+  --mostaza: #8f6f32;
 
   /* Theming Variables - Banca Privada / Sobrio */
-  --bg-gradient: linear-gradient(180deg, #f8fafc 0%, #eff4fa 100%);
+  --bg-gradient: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
   --text-main: #0f172a;
   --text-muted: #475569;
-  --glass-bg: rgba(255, 255, 255, 0.88);
-  --glass-border: rgba(15, 23, 42, 0.08);
-  --shadow: 0 10px 30px -12px rgba(10, 37, 64, 0.12), 0 2px 6px rgba(10, 37, 64, 0.04);
+  --glass-bg: rgba(255, 255, 255, 0.9);
+  --glass-border: rgba(15, 41, 66, 0.09);
+  --shadow: 0 10px 30px -12px rgba(15, 41, 66, 0.1), 0 2px 6px rgba(15, 41, 66, 0.04);
 }
 
 body.dark-mode {
-  --azul-oscuro: #60A5FA;
-  /* Brighter blue for contrast on dark bg */
-  --bg-gradient: linear-gradient(135deg, #0a1128 0%, #1a202c 100%);
-  --text-main: #f0f8ff;
-  --text-muted: #a0aec0;
-  --glass-bg: rgba(10, 25, 47, 0.7);
+  --azul-oscuro: #93b4d8;
+  /* Calm steel-blue for contrast on dark bg */
+  --dorado: #c9a96e;
+  --mostaza: #b89655;
+  --bg-gradient: linear-gradient(135deg, #0a1424 0%, #162235 100%);
+  --text-main: #f1f5f9;
+  --text-muted: #94a3b8;
+  --glass-bg: rgba(15, 28, 46, 0.78);
   --glass-border: rgba(255, 255, 255, 0.1);
-  --shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+  --shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.45);
 }
 
 * {

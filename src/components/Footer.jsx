@@ -16,15 +16,15 @@ const Footer = () => {
                     <div className="footer-section">
                         <h3>Contacto</h3>
                         <p style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                            <CorporateIcon name="phone" size={16} color="blue-dark" />
+                            <CorporateIcon name="phone" size={16} color="#cbb078" />
                             <span>WhatsApp: <a href="https://wa.me/573167443613">+57 316 744 3613</a></span>
                         </p>
                         <p style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                            <CorporateIcon name="instagram" size={16} color="red" />
+                            <CorporateIcon name="instagram" size={16} color="#cbb078" />
                             <span>Instagram: <a href="https://www.instagram.com/sebastian.restrepor/" target="_blank" rel="noopener noreferrer">@sebastian.restrepor</a></span>
                         </p>
                         <p style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                            <CorporateIcon name="mail" size={16} color="blue-dark" />
+                            <CorporateIcon name="mail" size={16} color="#cbb078" />
                             <span>sebastian.restrepo@suconsultorfinanciero.online</span>
                         </p>
                     </div>

@@ -32,8 +32,8 @@
 }
 
 .share-widget-container.active .share-widget-toggle {
-    background: linear-gradient(135deg, #e63946 0%, #c1121f 100%);
-    box-shadow: 0 4px 15px rgba(193, 18, 31, 0.4);
+    background: linear-gradient(135deg, #334155 0%, #1e293b 100%);
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.3);
 }
 
 .share-widget-menu {
@@ -71,10 +71,10 @@
 }
 
 .share-item.fb {
-    background-color: #1877F2;
+    background-color: #2b4c7e;
 }
 .share-item.fb:hover {
-    background-color: #165eab;
+    background-color: #1e3a5f;
 }
 
 .share-item.copy {

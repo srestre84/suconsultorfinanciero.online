@@ -16,23 +16,23 @@
     position: absolute;
     top: 25px;
     right: -45px;
-    background: var(--mostaza);
-    color: var(--azul-oscuro);
+    background: #8f6f32;
+    color: #ffffff;
     padding: 0.5rem 4rem;
     transform: rotate(45deg);
-    font-weight: 800;
-    font-size: 0.9rem;
+    font-weight: 700;
+    font-size: 0.82rem;
     letter-spacing: 2px;
     box-shadow: 0 4px 10px rgba(0,0,0,0.2);
     text-transform: uppercase;
 }
 
 .newsletter-title {
-    color: var(--mostaza) !important;
+    color: #e2cfa4 !important;
     font-size: 2.2rem !important;
     margin-bottom: 1rem;
     font-weight: 800;
-    text-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    text-shadow: 0 2px 8px rgba(0,0,0,0.25);
 }
 
 .newsletter-desc {
@@ -74,23 +74,23 @@
 }
 
 .newsletter-btn {
-    background: linear-gradient(135deg, var(--mostaza) 0%, #ffc107 100%) !important;
-    color: var(--azul-oscuro) !important;
+    background: linear-gradient(135deg, #a88746 0%, #8f6f32 100%) !important;
+    color: #ffffff !important;
     font-weight: 700 !important;
     padding: 1rem 2rem !important;
     border-radius: 50px !important;
-    border: none !important;
+    border: 1px solid rgba(255, 255, 255, 0.18) !important;
     font-size: 1.05rem !important;
     cursor: pointer;
     transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
-    box-shadow: 0 4px 15px rgba(225, 173, 1, 0.4) !important;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25) !important;
     white-space: normal;
 }
 
 .newsletter-btn:hover:not(:disabled) {
     transform: translateY(-3px) scale(1.02);
-    box-shadow: 0 8px 25px rgba(225, 173, 1, 0.6) !important;
-    background: linear-gradient(135deg, #ffc107 0%, var(--dorado) 100%) !important;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35) !important;
+    background: linear-gradient(135deg, #b89655 0%, #9a7938 100%) !important;
 }
 
 .newsletter-btn:disabled {

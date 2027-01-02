@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import CorporateIcon from '../components/CorporateIcon';
 import { collection, query, orderBy, onSnapshot, doc, updateDoc, deleteDoc } from 'firebase/firestore';
 import { db } from '../config/firebase';
 import { Helmet } from 'react-helmet-async';
@@ -111,15 +112,18 @@ const ManageReviews = () => {
                                     <div className="status-badge">{review.status}</div>
                                 </div>
 
-                                <div className="rating-stars">
-                                    {"⭐".repeat(review.rating)}
+                                <div className="rating-stars" style={{ display: 'inline-flex', gap: '3px', alignItems: 'center' }}>
+                                    {Array.from({ length: review.rating || 0 }).map((_, idx) => (
+                                        <CorporateIcon key={idx} name="star" size={16} color="gold" />
+                                    ))}
                                 </div>
 
                                 <p className="review-text">"{review.content}"</p>
 
                                 <div className="review-details">
-                                    <div className="detail-item product-type-badge">
-                                        📦 {review.productType || 'No especificado'}
+                                    <div className="detail-item product-type-badge" style={{ display: 'inline-flex', alignItems: 'center', gap: '5px' }}>
+                                        <CorporateIcon name="package" size={14} color="white" />
+                                        {review.productType || 'No especificado'}
                                     </div>
                                     <div className="detail-item">
                                         <span>Sat: {review.criteria.satisfaction}/5</span>

@@ -98,7 +98,7 @@ const PropertyCard = ({ property }) => {
             <div className="prop-card-body">
                 <h3 className="prop-card-title">{titulo}</h3>
                 <p className="prop-card-location" style={{ display: 'flex', alignItems: 'center', gap: '5px' }}>
-                    <CorporateIcon name="map-pin" size={16} color="red" />
+                    <CorporateIcon name="map-pin" size={16} color="slate" />
                     <span>{ubicacion.referencia} — {ubicacion.ciudad}, {ubicacion.departamento}</span>
                 </p>
                 <p className="prop-card-address">{ubicacion.edificio} · {ubicacion.direccion}</p>
@@ -136,7 +136,7 @@ const PropertyCard = ({ property }) => {
                     )}
                     {!caracteristicas.parqueadero && (
                         <div className="prop-spec prop-spec--no">
-                            <span className="prop-spec-icon"><CorporateIcon name="car" size={16} color="red" /></span>
+                            <span className="prop-spec-icon"><CorporateIcon name="car" size={16} color="slate" /></span>
                             <span>Sin parqueadero</span>
                         </div>
                     )}

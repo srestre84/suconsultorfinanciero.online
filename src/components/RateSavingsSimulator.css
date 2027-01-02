@@ -10,9 +10,9 @@
 
 .rss-badge {
     display: inline-block;
-    background: rgba(225, 173, 1, 0.16);
-    color: #9a7400;
-    border: 1px solid rgba(225, 173, 1, 0.45);
+    background: rgba(143, 111, 50, 0.1);
+    color: #7c5e27;
+    border: 1px solid rgba(143, 111, 50, 0.28);
     padding: 0.35rem 1rem;
     border-radius: 999px;
     font-size: 0.85rem;
@@ -119,8 +119,8 @@ body.dark-mode .rss-product-tab.active {
 }
 
 .rss-market-dot--live {
-    background: #1d4ed8;
-    box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.18);
+    background: #1e3a5f;
+    box-shadow: 0 0 0 3px rgba(30, 58, 95, 0.16);
 }
 
 body.dark-mode .rss-market-source {
@@ -223,7 +223,7 @@ body.dark-mode .rss-control-group {
 .rss-live-value {
     font-size: 1.1rem;
     font-weight: 800;
-    color: #b48200;
+    color: #7c5e27;
 }
 
 body.dark-mode .rss-live-value {
@@ -312,9 +312,9 @@ body.dark-mode .rss-live-value {
 }
 
 .rss-scenario-card--multibanca {
-    background: linear-gradient(135deg, rgba(0, 43, 91, 0.08) 0%, rgba(225, 173, 1, 0.12) 100%);
-    border: 2px solid var(--mostaza);
-    box-shadow: 0 6px 20px rgba(225, 173, 1, 0.14);
+    background: linear-gradient(135deg, rgba(15, 41, 66, 0.06) 0%, rgba(143, 111, 50, 0.09) 100%);
+    border: 1.5px solid var(--mostaza);
+    box-shadow: 0 6px 20px rgba(15, 41, 66, 0.08);
 }
 
 .rss-scenario-tag {
@@ -331,8 +331,8 @@ body.dark-mode .rss-live-value {
 }
 
 .rss-scenario-tag--gold {
-    background: var(--mostaza);
-    color: #002B5b;
+    background: #8f6f32;
+    color: #ffffff;
 }
 
 .rss-scenario-rate {

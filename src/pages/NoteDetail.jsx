@@ -187,7 +187,7 @@ function NoteDetail() {
 
                         <div className="value-item">
                             <div className="value-check">
-                                <CorporateIcon name="clock" size={24} color="red" />
+                                <CorporateIcon name="clock" size={24} color="slate" />
                             </div>
                             <div>
                                 <h4>Agilidad y Cero Filas</h4>

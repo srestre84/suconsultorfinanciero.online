@@ -72,8 +72,8 @@ function CompareRates() {
                     </h2>
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))', gap: '1.5rem' }}>
                         <div className="glass" style={{ padding: '1.75rem', borderRadius: '18px' }}>
-                            <div style={{ marginBottom: '0.75rem' }}>
-                                <CorporateIcon name="clipboard" size={34} color="blue" />
+                            <div style={{ marginBottom: '1rem' }}>
+                                <CorporateIcon name="clipboard" size={28} color="blue-dark" badge />
                             </div>
                             <h3 style={{ margin: '0 0 0.5rem', fontSize: '1.2rem' }}>1. Diagnóstico de tu perfil</h3>
                             <p style={{ margin: 0, color: 'var(--text-muted)', lineHeight: 1.6 }}>
@@ -81,8 +81,8 @@ function CompareRates() {
                             </p>
                         </div>
                         <div className="glass" style={{ padding: '1.75rem', borderRadius: '18px' }}>
-                            <div style={{ marginBottom: '0.75rem' }}>
-                                <CorporateIcon name="building" size={34} color="gold" />
+                            <div style={{ marginBottom: '1rem' }}>
+                                <CorporateIcon name="building" size={28} color="gold" badge />
                             </div>
                             <h3 style={{ margin: '0 0 0.5rem', fontSize: '1.2rem' }}>2. Comparativa entre +6 bancos</h3>
                             <p style={{ margin: 0, color: 'var(--text-muted)', lineHeight: 1.6 }}>
@@ -90,8 +90,8 @@ function CompareRates() {
                             </p>
                         </div>
                         <div className="glass" style={{ padding: '1.75rem', borderRadius: '18px' }}>
-                            <div style={{ marginBottom: '0.75rem' }}>
-                                <CorporateIcon name="handshake" size={34} color="blue" />
+                            <div style={{ marginBottom: '1rem' }}>
+                                <CorporateIcon name="handshake" size={28} color="blue-dark" badge />
                             </div>
                             <h3 style={{ margin: '0 0 0.5rem', fontSize: '1.2rem' }}>3. Trámite acompañado y $0 costo</h3>
                             <p style={{ margin: 0, color: 'var(--text-muted)', lineHeight: 1.6 }}>

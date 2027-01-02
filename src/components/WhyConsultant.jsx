@@ -17,7 +17,7 @@ const WhyConsultant = () => {
 
                 <div className="why-cards-grid">
                     <div className="why-card glass">
-                        <div className="why-card-icon"><CorporateIcon name="building" size={42} color="blue" /></div>
+                        <div className="why-card-icon"><CorporateIcon name="building" size={32} color="blue-dark" /></div>
                         <h3>Subasta entre +6 Bancos</h3>
                         <p>
                             Al ir directo a tu banco de siempre, solo ves <strong>su</strong> tasa. 
@@ -26,7 +26,7 @@ const WhyConsultant = () => {
                     </div>
 
                     <div className="why-card glass">
-                        <div className="why-card-icon"><CorporateIcon name="clock" size={42} color="red" /></div>
+                        <div className="why-card-icon"><CorporateIcon name="clock" size={32} color="slate" /></div>
                         <h3>Cero Filas y Cero Burocracia</h3>
                         <p>
                             Tu tiempo vale oro. Olvídate de visitar 4 sucursales, llenar carpetas repetitivas y hacer filas. 
@@ -35,7 +35,7 @@ const WhyConsultant = () => {
                     </div>
 
                     <div className="why-card glass">
-                        <div className="why-card-icon"><CorporateIcon name="lock" size={42} color="gold" /></div>
+                        <div className="why-card-icon"><CorporateIcon name="lock" size={32} color="gold" /></div>
                         <h3>Desembolso Directo del Banco</h3>
                         <p>
                             Seguridad total para ti. Nosotros gestionamos la aprobación, pero el banco desembolsa 
@@ -44,7 +44,7 @@ const WhyConsultant = () => {
                     </div>
 
                     <div className="why-card glass highlighted-card">
-                        <div className="why-card-icon"><CorporateIcon name="check" size={42} color="gold" /></div>
+                        <div className="why-card-icon"><CorporateIcon name="check" size={32} color="gold" /></div>
                         <h3>Asesoría Sin Costo</h3>
                         <p>
                             Recibes acompañamiento experto y personalizado de principio a fin con 
@@ -55,7 +55,7 @@ const WhyConsultant = () => {
 
                 {/* Banner de Garantía y Respaldo */}
                 <div className="why-trust-banner glass">
-                    <div className="why-trust-icon"><CorporateIcon name="shield" size={44} color="blue" /></div>
+                    <div className="why-trust-icon"><CorporateIcon name="shield" size={34} color="blue-dark" /></div>
                     <div className="why-trust-info">
                         <span className="why-trust-badge">Garantía de Transparencia</span>
                         <h4>¿Quieres validar con qué bancos trabajo?</h4>

@@ -70,7 +70,7 @@ function ServiceDetail() {
                     </Link>
 
                     <div className="service-detail-icon" style={{ marginBottom: '1.5rem' }}>
-                        <CorporateIcon name={service.icon} size={72} />
+                        <CorporateIcon name={service.icon} size={46} badge style={{ padding: '20px', borderRadius: '22px' }} />
                     </div>
 
                     <h1 style={{ color: 'var(--azul-oscuro)', fontSize: '2.5rem', marginBottom: '0.5rem' }}>

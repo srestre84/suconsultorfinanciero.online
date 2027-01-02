@@ -55,8 +55,8 @@ const Consulting = () => {
                                 cursor: 'pointer'
                             }}
                         >
-                            <div style={{ marginBottom: '1rem', filter: 'drop-shadow(0 4px 8px rgba(0,0,0,0.1))' }}>
-                                <CorporateIcon name={area.icon} size={50} />
+                            <div style={{ marginBottom: '1.25rem' }}>
+                                <CorporateIcon name={area.icon} size={34} badge />
                             </div>
                             <h3 style={{ color: 'var(--azul-oscuro)', fontSize: '1.4rem', marginBottom: '1rem', fontWeight: '800' }}>{area.title}</h3>
                             <p style={{ fontSize: '1.05rem', color: 'var(--text-muted)', lineHeight: '1.7' }}>{area.description}</p>
@@ -65,16 +65,16 @@ const Consulting = () => {
                     ))}
                 </div>
 
-                <div className="animate-fade-in delay-3" style={{ background: 'var(--mostaza)', padding: '2rem', borderRadius: '15px', color: 'var(--azul-oscuro)', maxWidth: '650px', margin: '0 auto', boxShadow: '0 8px 30px rgba(255, 215, 0, 0.3)' }}>
-                    <h3 style={{ color: 'var(--azul-oscuro)', marginBottom: '1rem', fontSize: '1.8rem', fontWeight: '800' }}>¿Hablamos de tus metas? Agendemos una sesión hoy.</h3>
-                    <p style={{ marginBottom: '1.5rem', fontSize: '1.15rem', fontWeight: '500' }}>Recibe una asesoría experta y personalizada. Analicemos tu caso bajo una lupa financiera para encontrar la mejor opción del mercado para ti.</p>
+                <div className="animate-fade-in delay-3" style={{ background: 'linear-gradient(135deg, #0f2942 0%, #1a365d 100%)', padding: '2.4rem 2rem', borderRadius: '18px', color: '#ffffff', maxWidth: '680px', margin: '0 auto', boxShadow: '0 14px 32px rgba(15, 41, 66, 0.22)', border: '1px solid rgba(168, 135, 70, 0.3)' }}>
+                    <h3 style={{ color: '#ffffff', marginBottom: '0.85rem', fontSize: '1.75rem', fontWeight: '800' }}>¿Hablamos de tus metas? Agendemos una sesión hoy.</h3>
+                    <p style={{ marginBottom: '1.75rem', fontSize: '1.08rem', fontWeight: '400', color: 'rgba(255, 255, 255, 0.84)' }}>Recibe una asesoría experta y personalizada. Analicemos tu caso bajo una lupa financiera para encontrar la mejor opción del mercado para ti.</p>
 
                     {/* Botón CTA (Llamado a la Acción). Redirige al WhatsApp para mejor conversión */}
                     <a
                         href="https://wa.me/573167443613?text=Hola,%20Sebastián.%20Me%20gustaría%20agendar%20una%20consultoría%20financiera%20para%20evaluar%20mi%20caso."
                         target="_blank"
                         rel="noopener noreferrer"
-                        style={{ display: 'inline-flex', alignItems: 'center', gap: '10px', fontSize: '1.15rem', padding: '1rem 2.5rem', backgroundColor: 'var(--azul-oscuro)', color: '#ffffff', fontWeight: 'bold', borderRadius: '30px', textDecoration: 'none', boxShadow: '0 4px 15px rgba(0, 43, 91, 0.4)', transition: 'transform 0.2s ease' }}
+                        style={{ display: 'inline-flex', alignItems: 'center', gap: '10px', fontSize: '1.08rem', padding: '1rem 2.4rem', background: 'linear-gradient(135deg, #a88746 0%, #8f6f32 100%)', color: '#ffffff', fontWeight: '700', borderRadius: '50px', textDecoration: 'none', boxShadow: '0 6px 18px rgba(0, 0, 0, 0.25)', transition: 'transform 0.2s ease' }}
                     >
                         <CorporateIcon name="chat" size={18} color="white" />
                         Solicitar Diagnóstico Gratuito

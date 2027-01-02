@@ -115,7 +115,7 @@ https://suconsultorfinanciero.online/`;
                                 }}
                             >
                                 <div className="service-icon">
-                                    <CorporateIcon name={service.icon} size={48} />
+                                    <CorporateIcon name={service.icon} size={36} />
                                 </div>
                                 <h3>{service.title}</h3>
                                 <p>{service.description}</p>
@@ -197,7 +197,7 @@ https://suconsultorfinanciero.online/`;
                         style={{ textDecoration: 'none' }}
                     >
                         <div className="service-icon">
-                            <CorporateIcon name="home" size={48} color="blue" />
+                            <CorporateIcon name="home" size={36} color="blue-dark" />
                         </div>
                         <h3>Apartamentos y lotes en venta</h3>
                         <p>Encuentra propiedades seleccionadas con asesoría financiera incluida. ¡Tenemos inmuebles disponibles ahora!</p>

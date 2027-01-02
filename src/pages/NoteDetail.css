@@ -38,9 +38,9 @@
 .note-badge {
     display: inline-block;
     background: var(--mostaza);
-    color: var(--azul-oscuro);
-    font-weight: 800;
-    font-size: 0.85rem;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.82rem;
     padding: 0.4rem 1.2rem;
     border-radius: 50px;
     letter-spacing: 1.5px;
