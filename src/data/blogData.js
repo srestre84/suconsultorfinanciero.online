@@ -1479,7 +1479,7 @@ export const blogData = [
 
             <h3>Cómo comparar +6 bancos sin filas y sin pagar asesoría</h3>
             <p>Con una <strong>asesoría multibanca personalizada sin costo</strong>, evaluamos tu perfil una sola vez y comparamos las condiciones reales (tasa E.A., seguros, plazo y beneficios) entre más de 6 bancos aliados para que las entidades compitan por tu crédito.</p>
-            <p>👉 <a href="/comparar-tasas"><strong>Usa ahora nuestro Comparador de Tasas y Simulador de Ahorro Multibanca</strong></a> para estimar cuánto puedes ahorrar y solicitar tu comparativa real sin costo.</p>
+            <p>→ <a href="/comparar-tasas"><strong>Usa ahora nuestro Comparador de Tasas y Simulador de Ahorro Multibanca</strong></a> para estimar cuánto puedes ahorrar y solicitar tu comparativa real sin costo.</p>
         `,
         date: "2026-12-29",
         author: "Sebastián - Consultor",
@@ -1511,7 +1511,7 @@ export const blogData = [
 
             <h3>Compara tu ahorro en menos de 1 minuto</h3>
             <p>Como <strong>asesor financiero multibanca</strong>, revisamos tu caso entre más de 6 bancos aliados para conseguirte la tasa más baja posible con <strong>asesoría personalizada 100% sin costo</strong>.</p>
-            <p>👉 <a href="/comparar-tasas"><strong>Simula cuánto ahorrarías en tu Compra de Cartera aquí</strong></a> y recibe tu diagnóstico gratuito por WhatsApp.</p>
+            <p>→ <a href="/comparar-tasas"><strong>Simula cuánto ahorrarías en tu Compra de Cartera aquí</strong></a> y recibe tu diagnóstico gratuito por WhatsApp.</p>
         `,
         date: "2026-12-29",
         author: "Sebastián - Consultor",
@@ -1535,10 +1535,137 @@ export const blogData = [
 
             <h3>Ventajas de comparar con asesoría multibanca sin costo</h3>
             <p>En <strong>Su Consultor Financiero</strong> analizamos tu perfil financiero y comparamos opciones entre <strong>+6 bancos aliados</strong> antes de radicar, ahorrándote filas, tiempo y millones en intereses — sin cobrarte un solo peso por la asesoría.</p>
-            <p>👉 <a href="/comparar-tasas"><strong>Ingresa al Simulador de Ahorro Multibanca</strong></a> y calcula cuánto baja tu cuota al conseguir una mejor tasa.</p>
+            <p>→ <a href="/comparar-tasas"><strong>Ingresa al Simulador de Ahorro Multibanca</strong></a> y calcula cuánto baja tu cuota al conseguir una mejor tasa.</p>
         `,
         date: "2026-12-29",
         author: "Sebastián - Consultor",
         imageUrl: "/blog_mejor_tasa_libre_inversion_2027.jpg"
+    },
+    {
+        id: 55,
+        slug: "salario-minimo-y-uvt-2027-colombia-como-afecta-tu-bolsillo-y-vivienda",
+        relatedService: "busqueda-banco-vivienda",
+        title: "Salario Mínimo ($1.927.746) y UVT 2027 ($55.673): Cómo Afectan tu Bolsillo, Impuestos y Compra de Vivienda",
+        excerpt: "Con el inicio de 2027 entran en vigencia el nuevo Salario Mínimo (+10,1%) y la UVT de la DIAN ($55.673). Conoce qué sube, cómo cambian los topes de vivienda VIS y el 4x1000, y cómo proteger tu flujo de caja.",
+        content: `
+            <p>El arranque de <strong>2027 en Colombia</strong> trae consigo dos cifras oficiales que redefinen el presupuesto mensual de millones de hogares, los topes tributarios ante la DIAN y el valor máximo de la vivienda de interés social: el nuevo <strong>Salario Mínimo Legal Vigente (SMLMV)</strong> y la <strong>Unidad de Valor Tributario (UVT)</strong>.</p>
+
+            <h3>1. Cifras oficiales clave para iniciar 2027</h3>
+            <ul>
+                <li><strong>Salario Mínimo 2027 (Decreto 1985):</strong> <strong>$1.927.746 COP</strong> mensuales (incremento del 10,1%).</li>
+                <li><strong>Auxilio de Transporte 2027 (Decreto 1986):</strong> <strong>$294.254 COP</strong> mensuales, para un ingreso total de <strong>$2.222.000 COP</strong> para quienes reciben ambos conceptos.</li>
+                <li><strong>UVT 2027 (Resolución DIAN 000045):</strong> <strong>$55.673 COP</strong> (ajuste del 6,30% según el IPC de ingresos medios).</li>
+            </ul>
+
+            <h3>2. Impacto directo en compra de vivienda y crédito hipotecario</h3>
+            <p>Si estás planeando comprar vivienda en 2027 o tienes una entrega programada este año, ten muy presente cómo se actualizan los topes de <strong>Vivienda de Interés Social (VIS)</strong>:</p>
+            <ul>
+                <li><strong>Tope VIS general (135 SMLMV):</strong> Sube a aproximadamente <strong>$260,2 millones</strong>.</li>
+                <li><strong>Tope VIS en grandes aglomeraciones urbanas (150 SMLMV):</strong> Asciende a aproximadamente <strong>$289,1 millones</strong>.</li>
+            </ul>
+            <p>Si firmaste escritura o tienes promesa en salarios mínimos para entrega en 2027, es fundamental <strong>recalcular desde enero tu capacidad de endeudamiento</strong> y asegurar la mejor tasa hipotecaria o de leasing habitacional antes de la escrituración.</p>
+
+            <h3>3. Qué cambia en impuestos y movimientos bancarios con la UVT en $55.673</h3>
+            <p>La actualización de la UVT ajusta automáticamente las bases tributarias desde el 1 de enero:</p>
+            <ul>
+                <li><strong>Tope exento del 4x1000 (350 UVT):</strong> Ahora puedes mover hasta <strong>$19.485.550 mensuales</strong> libres del gravamen en tu cuenta marcada como exenta.</li>
+                <li><strong>Retención en la fuente y declaración de renta:</strong> Las bases mínimas de retención por salarios y honorarios se actualizan en UVT, lo que te permite planear desde enero deducciones legales (intereses de vivienda, medicina prepagada, dependientes y aportes voluntarios).</li>
+            </ul>
+
+            <h3>Recomendación para enero de 2027</h3>
+            <p>Ajusta tu presupuesto mensual durante la primera quincena del año considerando los incrementos en cuotas de administración, aportes a seguridad social (si eres independiente) y servicios indexados. Si proyectas comprar vivienda o financiar un proyecto este año, compáralo con tiempo entre varias entidades.</p>
+            <p>→ <a href="/calculadora"><strong>Calcula hoy tu Capacidad de Crédito Hipotecario 2027</strong></a> o solicita una comparativa multibanca sin costo.</p>
+        `,
+        date: "2027-01-02",
+        author: "Sebastián - Consultor",
+        imageUrl: "/blog_salario_minimo_uvt_2027.jpg"
+    },
+    {
+        id: 56,
+        slug: "tasa-de-usura-enero-2027-colombia-oportunidad-compra-cartera",
+        relatedService: "compra-cartera",
+        title: "Tasa de Usura Baja a 28,40% E.A. en Enero 2027: Cómo Aprovecharla para Bajar tus Deudas de Fin de Año",
+        excerpt: "La Superfinanciera redujo en 87 puntos básicos la tasa de usura para enero de 2027 (28,40% E.A.). Descubre cómo usar este inicio de año para unificar tarjetas y reducir tus cuotas con compra de cartera.",
+        content: `
+            <p>El año 2027 comienza con un respiro para los usuarios del sistema financiero colombiano. Mediante la <strong>Resolución 2148</strong>, la Superintendencia Financiera certificó una reducción en el techo legal de cobro para créditos de consumo y tarjetas de crédito durante enero de 2027.</p>
+
+            <h3>Las cifras oficiales de tasas para enero 2027</h3>
+            <ul>
+                <li><strong>Tasa de Usura (Consumo y Ordinario):</strong> Baja a <strong>28,40% Efectivo Anual (E.A.)</strong>, lo que representa una disminución de <strong>87 puntos básicos</strong> frente al 29,27% E.A. de diciembre de 2026.</li>
+                <li><strong>Interés Bancario Corriente (IBC):</strong> Se ubica en <strong>18,93% E.A.</strong> para el primer mes del año.</li>
+                <li><strong>Contexto monetario:</strong> Aunque la tasa de intervención del Banco de la República cerró 2026 en <strong>12,50%</strong>, los bancos compiten activamente en enero para captar cartera de clientes con buen historial crediticio.</li>
+            </ul>
+
+            <h3>Por qué enero es el mejor mes para hacer Compra de Cartera</h3>
+            <p>Si en diciembre utilizaste tarjetas de crédito para regalos, viajes o gastos familiares, seguir pagando tasas cercanas al <strong>26% - 28% E.A.</strong> drena tu flujo de caja mensual. Al consolidar esas obligaciones mediante una <strong>compra de cartera</strong> en un banco con tasa preferencial:</p>
+            <ol>
+                <li><strong>Reduces drásticamente el interés efectivo:</strong> Pasas de tasas cercanas a la usura a tasas mucho más competitivas en crédito de consumo o libranza.</li>
+                <li><strong>Unificas tus obligaciones:</strong> Cambias 3 o 4 cuotas dispersas (y múltiples cuotas de manejo) por una sola cuota mensual organizada.</li>
+                <li><strong>Mejoras tu puntaje crediticio:</strong> Al bajar el porcentaje de utilización de tus cupos de tarjetas de crédito, tu score financiero tiende a fortalecerse.</li>
+            </ol>
+
+            <h3>Evita el error de aceptar la primera oferta</h3>
+            <p>No todos los bancos manejan el mismo apetito de riesgo ni las mismas campañas en enero. Comparar tu perfil entre <strong>+6 bancos aliados</strong> te permite identificar exactamente dónde obtienes el mayor ahorro real en tasa y seguros, con asesoría personalizada y <strong>sin costo para ti</strong>.</p>
+            <p>→ <a href="/comparar-tasas"><strong>Simula aquí cuánto puedes ahorrar en tu Compra de Cartera en 2027</strong></a> y recupera tu tranquilidad financiera desde enero.</p>
+        `,
+        date: "2027-01-02",
+        author: "Sebastián - Consultor",
+        imageUrl: "/blog_tasa_usura_enero_2027.jpg"
+    },
+    {
+        id: 57,
+        slug: "cesantias-2027-fechas-clave-como-usarlas-vivienda-credito",
+        relatedService: "hipotecario",
+        title: "Cesantías e Intereses 2027: Fechas Clave (31 de Enero y 14 de Febrero) y Cómo Usarlas para tu Vivienda",
+        excerpt: "Llegan los intereses a las cesantías y la consignación anual al fondo. Aprende las fechas límite de 2027 y las 3 estrategias más rentables para usarlas en cuota inicial o abono a capital de tu hipoteca.",
+        content: `
+            <p>El inicio de año en Colombia trae uno de los ingresos patrimoniales más importantes para los trabajadores formales: los <strong>intereses a las cesantías</strong> y la <strong>consignación anual de las cesantías</strong>. Bien administrados, estos recursos pueden acercarte años a tener casa propia o ahorrarte millones en intereses bancarios.</p>
+
+            <h3>Calendario obligatorio de cesantías en 2027</h3>
+            <ul>
+                <li><strong>Hasta el 31 de enero de 2027:</strong> Tu empleador debe pagarte directamente en tu nómina los <strong>intereses sobre las cesantías</strong> (equivalentes al 12% anual sobre el saldo acumulado del año anterior).</li>
+                <li><strong>Hasta el 14 de febrero de 2027:</strong> Plazo máximo legal para que la empresa consigne tus <strong>cesantías completas</strong> en el fondo que hayas elegido (Porvenir, Protección, Colfondos, Skandia o Fondo Nacional del Ahorro).</li>
+            </ul>
+
+            <h3>3 formas inteligentes de usar tus cesantías en 2027</h3>
+            <ol>
+                <li><strong>Completar la cuota inicial de tu vivienda:</strong> Puedes retirarlas para compra de vivienda nueva, usada o sobre planos. Cada peso adicional que pongas en la cuota inicial reduce el monto a financiar y mejora tu relación cuota/ingreso ante el banco.</li>
+                <li><strong>Hacer abono a capital en tu crédito hipotecario actual:</strong> Si ya tienes hipoteca, destinar tus cesantías a <strong>abono extraordinario a capital con reducción de plazo</strong> elimina intereses futuros de forma inmediata y puede recortar varios años de deuda.</li>
+                <li><strong>Remodelación o liberación de gravamen hipotecario:</strong> La ley permite retirarlas para mejoras locativas que valoricen tu inmueble o para cancelar total o parcialmente el saldo de tu deuda de vivienda.</li>
+            </ol>
+
+            <h3>¿Qué hacer con los intereses a las cesantías del 31 de enero?</h3>
+            <p>Al recibirlos en efectivo en tu cuenta, evita que se diluyan en gastos hormiga. Úsalos para <strong>cubrir obligaciones de inicio de año</strong> (impuesto predial con descuento por pronto pago, SOAT o matrícula) o para <strong>abonar a la deuda con la tasa de interés más alta</strong> que tengas vigente.</p>
+            <p>→ <a href="/comparar-tasas"><strong>Si planeas comprar vivienda o mejorar tu hipoteca en 2027, compara aquí las mejores tasas entre +6 bancos</strong></a> con asesoría sin costo.</p>
+        `,
+        date: "2027-01-02",
+        author: "Sebastián - Consultor",
+        imageUrl: "/blog_cesantias_2027.jpg"
+    },
+    {
+        id: 58,
+        slug: "plan-financiero-inicio-de-ano-2027-colombia-metas-credito",
+        relatedService: "libre-inversion",
+        title: "Plan Financiero para Iniciar 2027 en Colombia: 5 Decisiones Clave en Enero para Proteger tu Flujo de Caja",
+        excerpt: "Enero define el rumbo financiero de todo tu año. Sigue esta hoja de ruta práctica para auditar tus deudas, anticiparte a los gastos anuales y preparar tu perfil crediticio para las metas de 2027.",
+        content: `
+            <p>Más allá de los propósitos de año nuevo, la salud financiera de 2027 se construye con <strong>decisiones concretas durante enero</strong>. Los incrementos de inicio de año en arriendos, administración, transporte y pólizas suelen desajustar el presupuesto si no se revisan a tiempo.</p>
+
+            <h3>5 decisiones de alto impacto para ejecutar este mes</h3>
+            <ol>
+                <li><strong>Audita tus tasas de interés activas:</strong> Haz una lista de todos tus créditos vigentes (hipotecario, vehículo, libre inversión, libranza y tarjetas) con su saldo actual y tasa Efectiva Anual (E.A.). Identifica cuáles están por encima del promedio actual del mercado para renegociar o hacer compra de cartera.</li>
+                <li><strong>Provisiona los gastos anuales desde enero:</strong> Impuesto predial (aprovechando descuentos por pronto pago), impuesto vehicular, SOAT, seguros y declaración de renta. Dividir ese total entre 12 meses y apartarlo en una cuenta de alto rendimiento evita endeudarte después con tarjeta de crédito.</li>
+                <li><strong>Revisa tus seguros asociados a créditos:</strong> En muchos préstamos hipotecarios y de consumo, el seguro de vida deudores e incendio/terremoto representa una parte silenciosa pero relevante de la cuota mensual. Verificar que estén bien optimizados protege tu bolsillo todo el año.</li>
+                <li><strong>Protege tu puntaje crediticio antes de pedir financiación:</strong> Si planeas solicitar un crédito de vivienda, vehículo o libre inversión en 2027, mantén el uso de tus tarjetas por debajo del 30% del cupo y evita radicaciones masivas sin asesoría previa.</li>
+                <li><strong>Define una meta clara de liquidez o inversión:</strong> Antes de gastar, asigna un porcentaje fijo de tus ingresos mensuales al ahorro o a la reducción acelerada de deuda.</li>
+            </ol>
+
+            <h3>Empieza 2027 con estrategia y respaldo multibanca</h3>
+            <p>Contar con una segunda opinión técnica sobre tus créditos actuales o tus proyectos del año te ahorra tiempo, filas y millones en intereses. Recuerda que nuestra <strong>asesoría financiera multibanca es 100% sin costo</strong>.</p>
+            <p>→ <a href="/#descarga-pdf"><strong>Descarga gratis nuestra plantilla de Flujo de Caja</strong></a> o agenda tu diagnóstico financiero personalizado para 2027.</p>
+        `,
+        date: "2027-01-02",
+        author: "Sebastián - Consultor",
+        imageUrl: "/blog_plan_financiero_2027.jpg"
     }
 ];
